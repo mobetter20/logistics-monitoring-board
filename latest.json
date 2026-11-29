@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-11-28T19:48:02+00:00",
-  "requested_date": "2026-11-29",
+  "built_at": "2026-11-29T19:47:33+00:00",
+  "requested_date": "2026-11-30",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-11-29",
+    "requested_date": "2026-11-30",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: TCI Invests ₹350 Crore in Two New Ships, Targets One Lakh Tonnes of Coastal Shipping Capacity.",
-      "Competitor watch: Baseline unchanged.",
+      "Lead daily item: Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.",
+      "Competitor watch: Watch-level movement detected.",
       "Weekly strategy: Signal set changed."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-11-29",
+        "report_label": "2026-11-30",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,20 +36,20 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-11-29",
+        "report_label": "2026-11-30",
         "freshness": "current",
-        "change_label": "Baseline unchanged",
-        "summary": "No peer moved far enough to change the current competitive picture this run.",
-        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 6 days ago.",
+        "change_label": "Watch-level movement detected",
+        "summary": "Closest current peer watch item: Project44 Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "supporting_note": "Project44 is the closest thing to a live watch item in the current run.",
         "href": "competitor-watch.html"
       },
       {
         "title": "Weekly Strategy Brief",
         "cadence": "Weekly",
-        "report_label": "2026-W48",
+        "report_label": "2026-W49",
         "freshness": "current",
         "change_label": "Signal set changed",
-        "summary": "Transporeon is signaling AI positioning around unknown.",
+        "summary": "Project44 is signaling AI positioning around unknown.",
         "supporting_note": "The underlying strategic signal set differs from the prior weekly run.",
         "href": "strategy-brief.html"
       }
@@ -64,92 +64,97 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-11-29",
-    "last_updated": "2026-11-29 04:46",
+    "report_date": "2026-11-30",
+    "last_updated": "2026-11-30 04:45",
     "freshness": "current",
-    "status_note": "Market watch is led by TCI Invests ₹350 Crore in Two New Ships, Targets One Lakh Tonnes of Coastal Shipping Capacity.",
+    "status_note": "Market watch is led by Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: TCI Invests ₹350 Crore in Two New Ships, Targets One Lakh Tonnes of Coastal Shipping Capacity.",
+      "Lead market story: Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-11-29",
+      "report_date": "2026-11-30",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Who Maintains the Automated Port Crane?; Before Apparel Leaves the Factory: The Documentation Gap Importers Cannot Afford to Ignore; Russian Military Convoy Bound For Libya Turns Back After Ukraine Sinks Warship In Benghazi",
+      "headline": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground; Cargo Congestion Forces Nine Airlines to Suspend Freighter Operations at Navi Mumbai Airport; UNCTAD sees maritime trade stalling as container volumes grow",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "TCI Invests ₹350 Crore in Two New Ships, Targets One Lakh Tonnes of Coastal Shipping Capacity",
+    "headline": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
     "key_news_radar": [
       {
-        "title": "TCI Invests ₹350 Crore in Two New Ships, Targets One Lakh Tonnes of Coastal Shipping Capacity",
-        "summary": "Transport Corporation of India (TCI) is strengthening its coastal shipping business with an investment of approximately ₹350 crore in two new vessels, as part of its strategy to ex",
+        "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+        "summary": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade.",
+        "source": "S - News via Shippers Association on Inoreader",
+        "timestamp": "2026-11-29T13:29:54+00:00",
+        "confidence": "medium",
+        "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "s_news_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": [
+          "freightwaves_news"
+        ]
+      },
+      {
+        "title": "Cargo Congestion Forces Nine Airlines to Suspend Freighter Operations at Navi Mumbai Airport",
+        "summary": "Nine international airlines have temporarily suspended their freighter operations at Navi Mumbai International Airport (NMIA) amid severe cargo-handling bottlenecks, raising concer",
         "source": "India Seatrade News",
-        "timestamp": "2026-11-27T18:47:53+00:00",
+        "timestamp": "2026-11-29T18:52:43+00:00",
         "confidence": "high",
-        "link": "https://indiaseatradenews.com/tci-invests-%e2%82%b9350-crore-in-two-new-ships-targets-one-lakh-tonnes-of-coastal-shipping-capacity/",
-        "label": "Watch",
+        "link": "https://indiaseatradenews.com/cargo-congestion-forces-nine-airlines-to-suspend-freighter-operations-at-navi-mumbai-airport/",
+        "label": "Operational",
         "question_signal": "",
         "source_id": "india_seatrade_news",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "Transport and Logistics News - 25 November 2026",
-        "summary": "Boeing Returns to China Xiamen Airlines, a subsidiary of China Southern Airlines, has ordered 50 Boeing 737-8 MAX aircraft with a combined list price of $7.4 billion.",
-        "source": "English Archives - TrasportoEuropa",
-        "timestamp": "2026-11-27T19:00:20+00:00",
-        "confidence": "medium",
-        "link": "https://www.trasportoeuropa.it/english/transport-and-logistics-news-25-november-2026/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "english_archives_trasportoeuropa",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "India Positions for Global Green Marine Fuel Leadership as GH2 India seeks strong IMO Net-Zero Framework",
-        "summary": "Industry body writes to three key ministries ahead of crucial IMO negotiations, highlighting India’s growing green hydrogen and ammonia capabilities, potential investments of Rs.",
-        "source": "India Shipping News",
-        "timestamp": "2026-11-28T03:38:00+00:00",
+        "title": "UNCTAD sees maritime trade stalling as container volumes grow",
+        "summary": "Global seaborne trade is expected to stall in 2026, even as containerised trade grows by 3.3%, according to UN Trade and Development (UNCTAD).",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-11-29T14:01:17+00:00",
         "confidence": "high",
-        "link": "https://indiashippingnews.com/maritime/india-positions-for-global-green-marine-fuel-leadership-as-gh2-india-seeks-strong-imo-net-zero-framework/",
+        "link": "https://container-news.com/unctad-sees-maritime-trade-stalling-as-container-volumes-grow/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "india_shipping_news",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": [
+          "s_news_via_shippers_association_on_inoreader",
+          "container_news"
+        ]
+      },
+      {
+        "title": "India Shifts Crude Oil Sourcing Away from Russia",
+        "summary": "India is reducing its imports of Russian crude oil as domestic refiners diversify their supply sources amid changing global energy market conditions.",
+        "source": "India Seatrade News",
+        "timestamp": "2026-11-29T18:50:59+00:00",
+        "confidence": "high",
+        "link": "https://indiaseatradenews.com/india-shifts-crude-oil-sourcing-away-from-russia/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "india_seatrade_news",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "Who Maintains the Automated Port Crane?",
-        "summary": "Stand at the edge of a modernized shipping terminal, and you’re watching the future of global supply chain efficiency in motion.",
-        "source": "S - News via Shippers Association on Inoreader",
-        "timestamp": "2026-11-27T22:32:48+00:00",
-        "confidence": "medium",
-        "link": "https://www.globaltrademag.com/who-maintains-the-automated-port-crane/",
-        "label": "Operational",
+        "title": "ESL Launches IRC2 Service to Connect India with Jeddah and Aqaba",
+        "summary": "Emirates Shipping Line (ESL) is expanding its presence in the Red Sea trade corridor with the launch of its new India Red Sea Connector 2 (IRC2) container service, commencing on De",
+        "source": "India Seatrade News",
+        "timestamp": "2026-11-29T18:55:40+00:00",
+        "confidence": "high",
+        "link": "https://indiaseatradenews.com/esl-launches-irc2-service-to-connect-india-with-jeddah-and-aqaba/",
+        "label": "Watch",
         "question_signal": "",
-        "source_id": "s_news_via_shippers_association_on_inoreader",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Russian Military Convoy Bound For Libya Turns Back After Ukraine Sinks Warship In Benghazi",
-        "summary": "Image Credit: Wikipedia A Russian military convoy heading to Libya reversed course in the Mediterranean after Ukrainian sea drones sank a Russian corvette at the Libyan port of Ben",
-        "source": "Marine Insight",
-        "timestamp": "2026-11-28T09:43:30+00:00",
-        "confidence": "medium",
-        "link": "https://www.marineinsight.com/russian-military-convoy-libya-turns-back-russian-convoy-reverses-course-mediterr/?utm_source=rss&utm_medium=rss&utm_campaign=russian-military-convoy-libya-turns-back-russian-convoy-reverses-course-mediterr",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "marine_insight",
+        "source_id": "india_seatrade_news",
         "paywalled": false,
         "confirmed_by": []
       }
@@ -161,11 +166,11 @@
       },
       {
         "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
+        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
       },
       {
         "title": "",
-        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
       },
       {
         "title": "",
@@ -178,11 +183,11 @@
         "summary": ""
       },
       {
-        "title": "`Fuel / energy pressure` is still present across high-trust, trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "title": "`Inland / intermodal spillover` is still present across high-trust, trade-press coverage, but below recent baseline. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
-        "title": "`Inland / intermodal spillover` is still present across high-trust, trade-press coverage, but below recent baseline. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
+        "title": "`Fuel / energy pressure` is still present across high-trust, trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
         "summary": ""
       },
       {
@@ -192,6 +197,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-11-30",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground; Cargo Congestion Forces Nine Airlines to Suspend Freighter Operations at Navi Mumbai Airport; UNCTAD sees maritime trade stalling as container volumes grow",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-11-29",
         "write_now": "Maybe",
@@ -239,53 +252,44 @@
         "worth_attention_today": "5",
         "headline": "Durban backlog delays medicine shipments; Asia-US East Coast ocean freight rates top $10,000, up 300% from a year ago; Prosecutors uncover trucking playbook in multimillion-dollar port smuggling scheme",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-11-23",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Borderlands Mexico: Truckers secure 29 agreements on highway safety after nationwide strike; Caerus Shipping Introduces Direct Shipping Service Between Oman and India; The Importer’s File: What a Lender Actually Reads Before Approving Inventory Financing",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 111,
-      "high_trust": 26,
-      "trade_press": 85,
+      "total_items": 66,
+      "high_trust": 21,
+      "trade_press": 45,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-11-29.md",
-      "news_pipeline/output/digests/daily-digest-2026-11-29.md",
-      "news_pipeline/output/trends/daily-trends-2026-11-29.json"
+      "news_pipeline/output/reports/daily-brief-2026-11-30.md",
+      "news_pipeline/output/digests/daily-digest-2026-11-30.md",
+      "news_pipeline/output/trends/daily-trends-2026-11-30.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-11-29",
-    "run_started_at": "2026-11-29T04:46:15+09:00",
+    "report_date": "2026-11-30",
+    "run_started_at": "2026-11-30T04:45:57+09:00",
     "freshness": "current",
-    "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
-    "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
+    "status_note": "Meaningful competitor movement is present in the latest monitor run.",
+    "sparse_explanation": "",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "No peer moved far enough to change the current competitive picture this run.",
-      "Across peers, analytics, decision intelligence, and AI remain the dominant narrative cluster.",
-      "Latest lower-signal item came from Transporeon: Transporeon status page shows degraded services: Analytics (under maintenance) and Data transmission (under maintenance)."
+      "Closest current peer watch item: Project44 Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+      "Across peers, analytics, decision intelligence, and AI remain the dominant narrative cluster."
     ],
-    "change_label": "Baseline unchanged",
-    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 6 days ago.",
+    "change_label": "Watch-level movement detected",
+    "change_detail": "Project44 is the closest thing to a live watch item in the current run.",
     "targets_fetched": 28,
     "target_count": 28,
     "important_count": 0,
-    "watch_count": 0,
-    "last_signal_label": "6 days ago",
+    "watch_count": 1,
+    "last_signal_label": "Today",
     "company_summaries": [
       {
         "company": "Project44",
-        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement."
+        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement. Status page: Service Under Maintenance."
       },
       {
         "company": "FourKites",
@@ -327,8 +331,30 @@
       }
     ],
     "important_changes": [],
-    "watch_items": [],
+    "watch_items": [
+      {
+        "company": "Project44",
+        "importance": "watch",
+        "summary": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "signal_type": "status_change",
+        "page_slug": "status",
+        "source_title": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "source_url": "https://status.project44.com/api/v2/summary.json",
+        "evidence": [
+          "Service Under Maintenance",
+          "Ocean Carrier (under maintenance)"
+        ]
+      }
+    ],
     "recent_signal_history": [
+      {
+        "detected_date": "2026-11-30",
+        "company": "Project44",
+        "importance": "watch",
+        "signal_type": "status change",
+        "summary": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "source_url": "https://status.project44.com/api/v2/summary.json"
+      },
       {
         "detected_date": "2026-11-23",
         "company": "Transporeon",
@@ -368,49 +394,39 @@
         "signal_type": "website change",
         "summary": "Project44 platform page added stronger AI and automation, platform / control tower, optimization / procurement, execution and workflow, and data quality / connectivity language and introduced order management and connectivity / integrations messaging",
         "source_url": "https://www.project44.com/platform/"
-      },
-      {
-        "detected_date": "2026-11-19",
-        "company": "Transporeon",
-        "importance": "watch",
-        "signal_type": "status change",
-        "summary": "Transporeon status page shows degraded services: Support Services (under maintenance).",
-        "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261129T044615+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-11-29.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261130T044557+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-11-30.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
-    "week_label": "2026-W48",
-    "week_end_date": "2026-11-29",
+    "week_label": "2026-W49",
+    "week_end_date": "2026-11-30",
     "freshness": "current",
-    "status_note": "Transporeon is signaling AI positioning around unknown.",
+    "status_note": "Project44 is signaling AI positioning around unknown.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
-      "Transporeon is signaling AI positioning around unknown.",
+      "Project44 is signaling AI positioning around unknown.",
       "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "change_label": "Signal set changed",
     "change_detail": "The underlying strategic signal set differs from the prior weekly run.",
     "executive_takeaways": [
-      "Transporeon is signaling AI positioning around unknown.",
-      "Transporeon is signaling unknown around unknown."
+      "Project44 is signaling AI positioning around unknown."
     ],
     "strategic_movements": [
-      "Transporeon (direct competitor) is pushing AI positioning.",
-      "Transporeon (direct competitor) is pushing unknown."
+      "Project44 (direct competitor) is pushing AI positioning."
     ],
     "team_implications": [
-      "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
-      "This should be watched for whether it changes buyer expectations, category language, or the scope we need to own."
+      "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "open_questions": [
-      "Does our AI and decision-support story read as specific, credible, and tied to real operator workflows rather than generic automation language?"
+      "Does our AI and decision-support story read as specific, credible, and tied to real operator workflows rather than generic automation language?",
+      "Review the thesis register and confirm whether any newly active thesis should change current positioning, roadmap framing, or founder messaging."
     ],
     "coverage_confidence": "Observed 6/17 watch sources this week. Reference coverage is 0/2. Confidence is reduced by coverage gaps: Watch coverage gap for Freightos freightos_baltic_index: no seeded offline snapshot yet Watch coverage gap for New York Fed gscpi: no seeded offline snapshot yet",
     "coverage_summary": "Observed 6/17 watch sources this week. 11 live watch gaps remain.",
@@ -433,39 +449,35 @@
     "watch_source_total": 17,
     "reference_source_observed": 0,
     "reference_source_total": 2,
-    "important_signal_count": 2,
+    "important_signal_count": 1,
     "active_theses": [],
     "top_signals": [
       {
-        "entity_name": "Transporeon",
-        "source_title": "Transporeon status page shows degraded services: Analytics (under maintenance) and Data transmission (under maintenance).",
+        "entity_name": "Project44",
+        "source_title": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
         "source_layer": "direct competitor",
         "strategic_move": "AI positioning",
         "workflow_scope": "unknown",
         "claimed_outcome": "unknown",
         "importance_tier": "important",
         "confidence": "high",
-        "evidence_excerpt": "Transporeon status page shows degraded services: Analytics (under maintenance) and Data transmission (under maintenance). Service Under Maintenance",
+        "evidence_excerpt": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance). Service Under Maintenance",
         "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
         "emerging_motif": "unknown",
-        "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
-      },
-      {
-        "entity_name": "Transporeon",
-        "source_title": "Transporeon status page returned to all systems operational.",
-        "source_layer": "direct competitor",
-        "strategic_move": "Unknown",
-        "workflow_scope": "unknown",
-        "claimed_outcome": "unknown",
-        "importance_tier": "important",
-        "confidence": "high",
-        "evidence_excerpt": "Transporeon status page returned to all systems operational. All Systems Operational",
-        "team_implication": "This should be watched for whether it changes buyer expectations, category language, or the scope we need to own.",
-        "emerging_motif": "unknown",
-        "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
+        "source_url": "https://status.project44.com/api/v2/summary.json"
       }
     ],
     "recent_history": [
+      {
+        "week_label": "2026-W49",
+        "week_end_date": "2026-11-30",
+        "takeaway": "Project44 is signaling AI positioning around unknown.",
+        "signal_count": "1",
+        "active_thesis_count": "0",
+        "signal_signature": "Project44|direct_competitor|ai_positioning|45e916bc9dbba1e6feaca5cdfb16c5220a71f3f1",
+        "observed_source_count": "6",
+        "total_source_count": "17"
+      },
       {
         "week_label": "2026-W48",
         "week_end_date": "2026-11-29",
@@ -495,21 +507,11 @@
         "signal_signature": "FourKites|direct_competitor|ai_positioning|f6cb8aedb4af4ce4ff3beff438942afcedbc2a41 || Project44|direct_competitor|partnership|a900b300a15057ca205785d57b2f3ea077f762c3 || Project44|direct_competitor|ai_positioning|c2414dece48d921b66c586ad3f8381d22ca158d5 || Project44|direct_competitor|website_change|0e1adc0b0212a6afd304609e045f640d03a732a2",
         "observed_source_count": "6",
         "total_source_count": "17"
-      },
-      {
-        "week_label": "2026-W45",
-        "week_end_date": "2026-11-08",
-        "takeaway": "Project44 is reinforcing a stronger optimization procurement execution motif through AI positioning.",
-        "signal_count": "3",
-        "active_thesis_count": "0",
-        "signal_signature": "Project44|direct_competitor|workflow_expansion|c469815bcd2e26818cf231ffb31ee96e672edf1f || Wakeo|direct_competitor|ai_positioning|bdd6d05f0d9908e08161098fa00ee28e758c5d0d || Wakeo|direct_competitor|product_launch|2b62fae403d34046bee030de88005d2e2bb7760d",
-        "observed_source_count": "6",
-        "total_source_count": "17"
       }
     ],
     "source_artifacts": [
-      "strategic_intelligence/output/weekly-snapshot-2026-W48.json",
-      "strategic_intelligence/output/weekly-memo-2026-W48.md"
+      "strategic_intelligence/output/weekly-snapshot-2026-W49.json",
+      "strategic_intelligence/output/weekly-memo-2026-W49.md"
     ],
     "warnings": [
       "Watch coverage gap for Freightos freightos_baltic_index: no seeded offline snapshot yet",
