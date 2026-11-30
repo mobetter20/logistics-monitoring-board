@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-11-29T19:47:33+00:00",
-  "requested_date": "2026-11-30",
+  "built_at": "2026-11-30T19:47:39+00:00",
+  "requested_date": "2026-12-01",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,10 +15,10 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-11-30",
+    "requested_date": "2026-12-01",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.",
+      "Lead daily item: Ocean Freight: The ONE Metric Impacting Your Supply Chain Most.",
       "Competitor watch: Watch-level movement detected.",
       "Weekly strategy: Signal set changed."
     ],
@@ -26,7 +26,7 @@
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-11-30",
+        "report_label": "2026-12-01",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,10 +36,10 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-11-30",
+        "report_label": "2026-12-01",
         "freshness": "current",
         "change_label": "Watch-level movement detected",
-        "summary": "Closest current peer watch item: Project44 Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "summary": "Closest current peer watch item: Project44 Project44 status page returned to all systems operational.",
         "supporting_note": "Project44 is the closest thing to a live watch item in the current run.",
         "href": "competitor-watch.html"
       },
@@ -64,81 +64,78 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-11-30",
-    "last_updated": "2026-11-30 04:45",
+    "report_date": "2026-12-01",
+    "last_updated": "2026-12-01 04:45",
     "freshness": "current",
-    "status_note": "Market watch is led by Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.",
+    "status_note": "Market watch is led by Ocean Freight: The ONE Metric Impacting Your Supply Chain Most.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.",
+      "Lead market story: Ocean Freight: The ONE Metric Impacting Your Supply Chain Most.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-11-30",
+      "report_date": "2026-12-01",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground; Cargo Congestion Forces Nine Airlines to Suspend Freighter Operations at Navi Mumbai Airport; UNCTAD sees maritime trade stalling as container volumes grow",
+      "headline": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most; Mumbai Airfreight Rates Surge as Freighters Divert Amid Airport Congestion; Container freight rates rise from China to the Mediterranean",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+    "headline": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
     "key_news_radar": [
       {
-        "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-        "summary": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade.",
-        "source": "S - News via Shippers Association on Inoreader",
-        "timestamp": "2026-11-29T13:29:54+00:00",
-        "confidence": "medium",
-        "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "s_news_via_shippers_association_on_inoreader",
-        "paywalled": false,
-        "confirmed_by": [
-          "freightwaves_news"
-        ]
-      },
-      {
-        "title": "Cargo Congestion Forces Nine Airlines to Suspend Freighter Operations at Navi Mumbai Airport",
-        "summary": "Nine international airlines have temporarily suspended their freighter operations at Navi Mumbai International Airport (NMIA) amid severe cargo-handling bottlenecks, raising concer",
-        "source": "India Seatrade News",
-        "timestamp": "2026-11-29T18:52:43+00:00",
+        "title": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
+        "summary": "#fwtv_Hx7d14S4rJA .fwtv-panel{border:1px solid #d0d0d0;padding:18px;border-radius:6px;line-height:1.6}#fwtv_Hx7d14S4rJA .fwtv-panel p{margin:0 0 12px}#fwtv_Hx7d14S4rJA .fwtv-note{f",
+        "source": "FreightWaves — News Section (longer history)",
+        "timestamp": "2026-11-30T19:21:17+00:00",
         "confidence": "high",
-        "link": "https://indiaseatradenews.com/cargo-congestion-forces-nine-airlines-to-suspend-freighter-operations-at-navi-mumbai-airport/",
+        "link": "https://www.freightwaves.com/news/ocean-freight-the-one-metric-impacting-your-supply-chain-most",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "india_seatrade_news",
+        "source_id": "freightwaves_news",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "UNCTAD sees maritime trade stalling as container volumes grow",
-        "summary": "Global seaborne trade is expected to stall in 2026, even as containerised trade grows by 3.3%, according to UN Trade and Development (UNCTAD).",
+        "title": "UNCTAD Warns Global Maritime Trade Will Stall in 2026 Amid Shipping Disruptions",
+        "summary": "Global maritime trade is set to stagnate in 2026 as geopolitical conflicts, disruptions along major shipping routes and growing uncertainty in international commerce continue to af",
         "source": "Monitoring Feeds via Shippers Association on Inoreader",
-        "timestamp": "2026-11-29T14:01:17+00:00",
+        "timestamp": "2026-11-30T17:44:01+00:00",
         "confidence": "high",
-        "link": "https://container-news.com/unctad-sees-maritime-trade-stalling-as-container-volumes-grow/",
+        "link": "https://www.globaltrademag.com/unctad-warns-global-maritime-trade-will-stall-in-2026-amid-shipping-disruptions/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
         "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
+        "summary": "An eastern Canadian port set a new mark as its continues to pursue growth ambitions to become a major gateway for the trans-Atlantic trade.",
+        "source": "FreightWaves — News Section (longer history)",
+        "timestamp": "2026-11-30T11:01:00+00:00",
+        "confidence": "high",
+        "link": "https://www.freightwaves.com/news/port-saint-john-advances-global-gateway-ambitions-with-biggest-ever-container-ship-call",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "freightwaves_news",
+        "paywalled": false,
         "confirmed_by": [
-          "s_news_via_shippers_association_on_inoreader",
-          "container_news"
+          "s_news_via_shippers_association_on_inoreader"
         ]
       },
       {
-        "title": "India Shifts Crude Oil Sourcing Away from Russia",
-        "summary": "India is reducing its imports of Russian crude oil as domestic refiners diversify their supply sources amid changing global energy market conditions.",
+        "title": "Mumbai Airfreight Rates Surge as Freighters Divert Amid Airport Congestion",
+        "summary": "Mumbai’s air cargo sector is facing significant operational disruption as international cargo airlines divert freighter services to alternative airports amid infrastructure bottlen",
         "source": "India Seatrade News",
-        "timestamp": "2026-11-29T18:50:59+00:00",
+        "timestamp": "2026-11-30T18:55:28+00:00",
         "confidence": "high",
-        "link": "https://indiaseatradenews.com/india-shifts-crude-oil-sourcing-away-from-russia/",
+        "link": "https://indiaseatradenews.com/mumbai-airfreight-rates-surge-as-freighters-divert-amid-airport-congestion/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "india_seatrade_news",
@@ -146,15 +143,15 @@
         "confirmed_by": []
       },
       {
-        "title": "ESL Launches IRC2 Service to Connect India with Jeddah and Aqaba",
-        "summary": "Emirates Shipping Line (ESL) is expanding its presence in the Red Sea trade corridor with the launch of its new India Red Sea Connector 2 (IRC2) container service, commencing on De",
-        "source": "India Seatrade News",
-        "timestamp": "2026-11-29T18:55:40+00:00",
-        "confidence": "high",
-        "link": "https://indiaseatradenews.com/esl-launches-irc2-service-to-connect-india-with-jeddah-and-aqaba/",
-        "label": "Watch",
+        "title": "Container freight rates rise from China to the Mediterranean",
+        "summary": "Drewry’s World Container Index fell by 3% to $4,032 per FEU on 26 November 2026, reflecting the eighth consecutive week of declining transpacific rates.",
+        "source": "English Archives - TrasportoEuropa",
+        "timestamp": "2026-11-30T11:01:51+00:00",
+        "confidence": "medium",
+        "link": "https://www.trasportoeuropa.it/english/container-freight-rates-rise-from-china-to-the-mediterranean/",
+        "label": "Operational",
         "question_signal": "",
-        "source_id": "india_seatrade_news",
+        "source_id": "english_archives_trasportoeuropa",
         "paywalled": false,
         "confirmed_by": []
       }
@@ -162,32 +159,32 @@
     "hot_topics": [
       {
         "title": "",
-        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
-      },
-      {
-        "title": "",
         "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
       },
       {
         "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
+        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
       },
       {
         "title": "",
         "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
+      },
+      {
+        "title": "",
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
       }
     ],
     "business_angles": [
       {
-        "title": "`Hormuz / Middle East disruption` is still present across high-trust, trade-press coverage, but below recent baseline. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
+        "title": "`Inland / intermodal spillover` is running above its recent baseline across high-trust, trade-press coverage. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
-        "title": "`Inland / intermodal spillover` is still present across high-trust, trade-press coverage, but below recent baseline. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
+        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
         "summary": ""
       },
       {
-        "title": "`Fuel / energy pressure` is still present across high-trust, trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
         "summary": ""
       },
       {
@@ -197,6 +194,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-01",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most; Mumbai Airfreight Rates Surge as Freighters Divert Amid Airport Congestion; Container freight rates rise from China to the Mediterranean",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-11-30",
         "write_now": "Maybe",
@@ -244,39 +249,31 @@
         "worth_attention_today": "5",
         "headline": "Report from Containertrends conference: Automation is not a one-size-fits-all solution; How AI Creates Hidden Risks in Multi-Tier Supply Networks; ‘Istanbul bypass alone won’t fix the Middle Corridor’",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-11-24",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Durban backlog delays medicine shipments; Asia-US East Coast ocean freight rates top $10,000, up 300% from a year ago; Prosecutors uncover trucking playbook in multimillion-dollar port smuggling scheme",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 66,
-      "high_trust": 21,
-      "trade_press": 45,
+      "total_items": 313,
+      "high_trust": 85,
+      "trade_press": 228,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-11-30.md",
-      "news_pipeline/output/digests/daily-digest-2026-11-30.md",
-      "news_pipeline/output/trends/daily-trends-2026-11-30.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-01.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-01.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-01.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-11-30",
-    "run_started_at": "2026-11-30T04:45:57+09:00",
+    "report_date": "2026-12-01",
+    "run_started_at": "2026-12-01T04:45:57+09:00",
     "freshness": "current",
     "status_note": "Meaningful competitor movement is present in the latest monitor run.",
     "sparse_explanation": "",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "Closest current peer watch item: Project44 Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+      "Closest current peer watch item: Project44 Project44 status page returned to all systems operational.",
       "Across peers, analytics, decision intelligence, and AI remain the dominant narrative cluster."
     ],
     "change_label": "Watch-level movement detected",
@@ -289,7 +286,7 @@
     "company_summaries": [
       {
         "company": "Project44",
-        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement. Status page: Service Under Maintenance."
+        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement."
       },
       {
         "company": "FourKites",
@@ -335,18 +332,26 @@
       {
         "company": "Project44",
         "importance": "watch",
-        "summary": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "summary": "Project44 status page returned to all systems operational.",
         "signal_type": "status_change",
         "page_slug": "status",
-        "source_title": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "source_title": "Project44 status page returned to all systems operational.",
         "source_url": "https://status.project44.com/api/v2/summary.json",
         "evidence": [
-          "Service Under Maintenance",
-          "Ocean Carrier (under maintenance)"
+          "All Systems Operational",
+          "Global Database Maintenance"
         ]
       }
     ],
     "recent_signal_history": [
+      {
+        "detected_date": "2026-12-01",
+        "company": "Project44",
+        "importance": "watch",
+        "signal_type": "status change",
+        "summary": "Project44 status page returned to all systems operational.",
+        "source_url": "https://status.project44.com/api/v2/summary.json"
+      },
       {
         "detected_date": "2026-11-30",
         "company": "Project44",
@@ -372,45 +377,38 @@
         "source_url": "https://www.project44.com/"
       },
       {
+        "detected_date": "2026-11-20",
+        "company": "Transporeon",
+        "importance": "watch",
+        "signal_type": "status change",
+        "summary": "Transporeon status page returned to all systems operational.",
+        "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
+      },
+      {
         "detected_date": "2026-11-19",
         "company": "Project44",
         "importance": "important",
         "signal_type": "website change",
         "summary": "Project44 solutions page added stronger AI and automation, platform / control tower, optimization / procurement, execution and workflow, and data quality / connectivity language and introduced order management and connectivity / integrations messaging",
         "source_url": "https://www.project44.com/industries/"
-      },
-      {
-        "detected_date": "2026-11-19",
-        "company": "Project44",
-        "importance": "important",
-        "signal_type": "website change",
-        "summary": "Project44 homepage added stronger AI and automation, platform / control tower, optimization / procurement, execution and workflow, and data quality / connectivity language and introduced order management and connectivity / integrations messaging",
-        "source_url": "https://www.project44.com/"
-      },
-      {
-        "detected_date": "2026-11-19",
-        "company": "Project44",
-        "importance": "important",
-        "signal_type": "website change",
-        "summary": "Project44 platform page added stronger AI and automation, platform / control tower, optimization / procurement, execution and workflow, and data quality / connectivity language and introduced order management and connectivity / integrations messaging",
-        "source_url": "https://www.project44.com/platform/"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261130T044557+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-11-30.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261201T044557+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-01.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W49",
-    "week_end_date": "2026-11-30",
+    "week_end_date": "2026-12-01",
     "freshness": "current",
     "status_note": "Project44 is signaling AI positioning around unknown.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
       "Project44 is signaling AI positioning around unknown.",
+      "Current working thesis: AI-led positioning is increasingly being used to reframe logistics software from monitoring toward decision support.",
       "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "change_label": "Signal set changed",
@@ -449,19 +447,21 @@
     "watch_source_total": 17,
     "reference_source_observed": 0,
     "reference_source_total": 2,
-    "important_signal_count": 1,
-    "active_theses": [],
+    "important_signal_count": 2,
+    "active_theses": [
+      "AI-led positioning is increasingly being used to reframe logistics software from monitoring toward decision support."
+    ],
     "top_signals": [
       {
         "entity_name": "Project44",
-        "source_title": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "source_title": "Project44 status page returned to all systems operational.",
         "source_layer": "direct competitor",
         "strategic_move": "AI positioning",
         "workflow_scope": "unknown",
         "claimed_outcome": "unknown",
         "importance_tier": "important",
         "confidence": "high",
-        "evidence_excerpt": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance). Service Under Maintenance",
+        "evidence_excerpt": "Project44 status page returned to all systems operational. All Systems Operational",
         "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
         "emerging_motif": "unknown",
         "source_url": "https://status.project44.com/api/v2/summary.json"
@@ -470,11 +470,11 @@
     "recent_history": [
       {
         "week_label": "2026-W49",
-        "week_end_date": "2026-11-30",
+        "week_end_date": "2026-12-01",
         "takeaway": "Project44 is signaling AI positioning around unknown.",
-        "signal_count": "1",
-        "active_thesis_count": "0",
-        "signal_signature": "Project44|direct_competitor|ai_positioning|45e916bc9dbba1e6feaca5cdfb16c5220a71f3f1",
+        "signal_count": "2",
+        "active_thesis_count": "1",
+        "signal_signature": "Project44|direct_competitor|status_change|0bdd376d6cb39ad3e88303ea6049a1ae3bcc8765 || Project44|direct_competitor|ai_positioning|45e916bc9dbba1e6feaca5cdfb16c5220a71f3f1",
         "observed_source_count": "6",
         "total_source_count": "17"
       },
