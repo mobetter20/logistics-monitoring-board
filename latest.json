@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-11-30T19:47:39+00:00",
-  "requested_date": "2026-12-01",
+  "built_at": "2026-12-01T19:47:42+00:00",
+  "requested_date": "2026-12-02",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-01",
+    "requested_date": "2026-12-02",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Ocean Freight: The ONE Metric Impacting Your Supply Chain Most.",
-      "Competitor watch: Watch-level movement detected.",
+      "Lead daily item: Yang Ming’s megamax strategy: A new balance of power within the Premier Alliance?.",
+      "Competitor watch: Important change detected.",
       "Weekly strategy: Signal set changed."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-01",
+        "report_label": "2026-12-02",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-01",
+        "report_label": "2026-12-02",
         "freshness": "current",
-        "change_label": "Watch-level movement detected",
-        "summary": "Closest current peer watch item: Project44 Project44 status page returned to all systems operational.",
-        "supporting_note": "Project44 is the closest thing to a live watch item in the current run.",
+        "change_label": "Important change detected",
+        "summary": "Newest meaningful competitor move: Project44 Project44 homepage added stronger optimization / procurement, execution and workflow, analytics and decision intelligence, and data quality / connectivity language and introduced TMS and analytics messaging",
+        "supporting_note": "Project44 is driving the newest meaningful change in the peer set.",
         "href": "competitor-watch.html"
       },
       {
@@ -49,7 +49,7 @@
         "report_label": "2026-W49",
         "freshness": "current",
         "change_label": "Signal set changed",
-        "summary": "Project44 is signaling AI positioning around unknown.",
+        "summary": "Project44 is reinforcing a stronger optimization procurement execution motif through AI positioning.",
         "supporting_note": "The underlying strategic signal set differs from the prior weekly run.",
         "href": "strategy-brief.html"
       }
@@ -64,50 +64,63 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-01",
-    "last_updated": "2026-12-01 04:45",
+    "report_date": "2026-12-02",
+    "last_updated": "2026-12-02 04:46",
     "freshness": "current",
-    "status_note": "Market watch is led by Ocean Freight: The ONE Metric Impacting Your Supply Chain Most.",
+    "status_note": "Market watch is led by Yang Ming’s megamax strategy: A new balance of power within the Premier Alliance?.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Ocean Freight: The ONE Metric Impacting Your Supply Chain Most.",
+      "Lead market story: Yang Ming’s megamax strategy: A new balance of power within the Premier Alliance?.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most; Mumbai Airfreight Rates Surge as Freighters Divert Amid Airport Congestion; Container freight rates rise from China to the Mediterranean",
+      "headline": "UK port congestion: rail freight’s opportunities and headaches; High Freight Costs and Transit Delays Disrupt India’s Onion Trade with the Gulf; AI freight boom tests Taoyuan's ground handling, not its aircraft",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
+    "headline": "Yang Ming’s megamax strategy: A new balance of power within the Premier Alliance?",
     "key_news_radar": [
       {
-        "title": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
-        "summary": "#fwtv_Hx7d14S4rJA .fwtv-panel{border:1px solid #d0d0d0;padding:18px;border-radius:6px;line-height:1.6}#fwtv_Hx7d14S4rJA .fwtv-panel p{margin:0 0 12px}#fwtv_Hx7d14S4rJA .fwtv-note{f",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-11-30T19:21:17+00:00",
+        "title": "Yang Ming’s megamax strategy: A new balance of power within the Premier Alliance?",
+        "summary": "Yang Ming’s entry into the 24,000 TEU containership segment has been under consideration for more than two years.",
+        "source": "Container News",
+        "timestamp": "2026-12-01T14:00:04+00:00",
         "confidence": "high",
-        "link": "https://www.freightwaves.com/news/ocean-freight-the-one-metric-impacting-your-supply-chain-most",
+        "link": "https://container-news.com/yang-mings-megamax-strategy-a-new-balance-of-power-within-the-premier-alliance/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "freightwaves_news",
+        "source_id": "container_news",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "UNCTAD Warns Global Maritime Trade Will Stall in 2026 Amid Shipping Disruptions",
-        "summary": "Global maritime trade is set to stagnate in 2026 as geopolitical conflicts, disruptions along major shipping routes and growing uncertainty in international commerce continue to af",
+        "title": "UK port congestion: rail freight’s opportunities and headaches",
+        "summary": "Surging container volumes could create opportunities for rail, but infrastructure constraints may limit the industry’s ability to respond.",
+        "source": "RailFreight.com",
+        "timestamp": "2026-12-01T10:25:12+00:00",
+        "confidence": "medium",
+        "link": "https://www.railfreight.com/railfreight/2026/12/01/uk-port-congestion-rail-freights-opportunities-and-headaches/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "railfreight",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "UNCTAD Warns of Global Shipping Glut as Fleet Capacity Outpaces Trade Demand",
+        "summary": "The global merchant fleet continues to expand despite slowing maritime trade growth, raising concerns that the shipping industry could face a new wave of excess capacity as geopoli",
         "source": "Monitoring Feeds via Shippers Association on Inoreader",
-        "timestamp": "2026-11-30T17:44:01+00:00",
+        "timestamp": "2026-12-01T10:40:08+00:00",
         "confidence": "high",
-        "link": "https://www.globaltrademag.com/unctad-warns-global-maritime-trade-will-stall-in-2026-amid-shipping-disruptions/",
+        "link": "https://www.globaltrademag.com/unctad-warns-of-global-shipping-glut-as-fleet-capacity-outpaces-trade-demand/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
@@ -115,27 +128,12 @@
         "confirmed_by": []
       },
       {
-        "title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
-        "summary": "An eastern Canadian port set a new mark as its continues to pursue growth ambitions to become a major gateway for the trans-Atlantic trade.",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-11-30T11:01:00+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/port-saint-john-advances-global-gateway-ambitions-with-biggest-ever-container-ship-call",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": [
-          "s_news_via_shippers_association_on_inoreader"
-        ]
-      },
-      {
-        "title": "Mumbai Airfreight Rates Surge as Freighters Divert Amid Airport Congestion",
-        "summary": "Mumbai’s air cargo sector is facing significant operational disruption as international cargo airlines divert freighter services to alternative airports amid infrastructure bottlen",
+        "title": "High Freight Costs and Transit Delays Disrupt India’s Onion Trade with the Gulf",
+        "summary": "AL NOOR EXIM’s Shakir Maza speaks to India Seatrade on the impact of regional disruptions, rising logistics costs and the outlook for India’s onion exports to GCC markets.",
         "source": "India Seatrade News",
-        "timestamp": "2026-11-30T18:55:28+00:00",
+        "timestamp": "2026-12-01T01:12:54+00:00",
         "confidence": "high",
-        "link": "https://indiaseatradenews.com/mumbai-airfreight-rates-surge-as-freighters-divert-amid-airport-congestion/",
+        "link": "https://indiaseatradenews.com/high-freight-costs-and-transit-delays-disrupt-indias-onion-trade-with-the-gulf/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "india_seatrade_news",
@@ -143,12 +141,12 @@
         "confirmed_by": []
       },
       {
-        "title": "Container freight rates rise from China to the Mediterranean",
-        "summary": "Drewry’s World Container Index fell by 3% to $4,032 per FEU on 26 November 2026, reflecting the eighth consecutive week of declining transpacific rates.",
+        "title": "Air freight rates rise, led by transatlantic routes",
+        "summary": "Air freight rates have reversed their third-quarter 2026 decline and started rising again, with the steepest increase on the Europe-North America route, up 21.7% quarter on quarter",
         "source": "English Archives - TrasportoEuropa",
-        "timestamp": "2026-11-30T11:01:51+00:00",
+        "timestamp": "2026-12-01T10:25:38+00:00",
         "confidence": "medium",
-        "link": "https://www.trasportoeuropa.it/english/container-freight-rates-rise-from-china-to-the-mediterranean/",
+        "link": "https://www.trasportoeuropa.it/english/air-freight-rates-rise-led-by-transatlantic-routes/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "english_archives_trasportoeuropa",
@@ -159,11 +157,11 @@
     "hot_topics": [
       {
         "title": "",
-        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
+        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
       },
       {
         "title": "",
-        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
       },
       {
         "title": "",
@@ -171,16 +169,16 @@
       },
       {
         "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
+        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
       }
     ],
     "business_angles": [
       {
-        "title": "`Inland / intermodal spillover` is running above its recent baseline across high-trust, trade-press coverage. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
+        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
         "summary": ""
       },
       {
-        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
+        "title": "`Fuel / energy pressure` is running above its recent baseline across high-trust, trade-press coverage. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
         "summary": ""
       },
       {
@@ -194,6 +192,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-02",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "UK port congestion: rail freight’s opportunities and headaches; High Freight Costs and Transit Delays Disrupt India’s Onion Trade with the Gulf; AI freight boom tests Taoyuan's ground handling, not its aircraft",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-01",
         "write_now": "Maybe",
@@ -241,47 +247,39 @@
         "worth_attention_today": "5",
         "headline": "The Holiday Supply Chain Lesson: Plan to a Longer Horizon; J.B. Hunt urges STB to reject Union Pacific-Norfolk Southern merger; Vallarpadam Exporters Seek Waiver of Detention and Demurrage Charges After Scanning Boycott",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-11-25",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Report from Containertrends conference: Automation is not a one-size-fits-all solution; How AI Creates Hidden Risks in Multi-Tier Supply Networks; ‘Istanbul bypass alone won’t fix the Middle Corridor’",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 313,
-      "high_trust": 85,
-      "trade_press": 228,
+      "total_items": 320,
+      "high_trust": 67,
+      "trade_press": 253,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-01.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-01.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-01.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-02.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-02.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-02.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-01",
-    "run_started_at": "2026-12-01T04:45:57+09:00",
+    "report_date": "2026-12-02",
+    "run_started_at": "2026-12-02T04:46:02+09:00",
     "freshness": "current",
     "status_note": "Meaningful competitor movement is present in the latest monitor run.",
     "sparse_explanation": "",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "Closest current peer watch item: Project44 Project44 status page returned to all systems operational.",
+      "Newest meaningful competitor move: Project44 Project44 homepage added stronger optimization / procurement, execution and workflow, analytics and decision intelligence, and data quality / connectivity language and introduced TMS and analytics messaging",
       "Across peers, analytics, decision intelligence, and AI remain the dominant narrative cluster."
     ],
-    "change_label": "Watch-level movement detected",
-    "change_detail": "Project44 is the closest thing to a live watch item in the current run.",
+    "change_label": "Important change detected",
+    "change_detail": "Project44 is driving the newest meaningful change in the peer set.",
     "targets_fetched": 28,
     "target_count": 28,
-    "important_count": 0,
-    "watch_count": 1,
+    "important_count": 2,
+    "watch_count": 0,
     "last_signal_label": "Today",
     "company_summaries": [
       {
@@ -327,23 +325,44 @@
         "count": "3"
       }
     ],
-    "important_changes": [],
-    "watch_items": [
+    "important_changes": [
       {
         "company": "Project44",
-        "importance": "watch",
-        "summary": "Project44 status page returned to all systems operational.",
-        "signal_type": "status_change",
-        "page_slug": "status",
-        "source_title": "Project44 status page returned to all systems operational.",
-        "source_url": "https://status.project44.com/api/v2/summary.json",
+        "importance": "important",
+        "summary": "Project44 homepage added stronger optimization / procurement, execution and workflow, analytics and decision intelligence, and data quality / connectivity language and introduced TMS and analytics messaging",
+        "signal_type": "website_change",
+        "page_slug": "homepage",
+        "source_title": "Project44 homepage added stronger optimization / procurement, execution and workflow, analytics and decision intelligence, and data quality / connectivity language and introduced TMS and analytics messaging -> suggests expansion beyond tracking into procurement or optimization",
+        "source_url": "https://www.project44.com/",
         "evidence": [
-          "All Systems Operational",
-          "Global Database Maintenance"
+          "Navigating the Great Reconfiguration: Introducing the Better Supply Chains TMS NExus™",
+          "Our partnership with project44 has played an important role in helping Tailored Brands build a more connected and visible supply chain. As we introduce Intelligent TMS, the solution will enable us to further connect planning, execution, and analytics to drive smarter, more efficient operations across our network. Jamie Bragg EVP & Chief Supply Chain Office at Tailored Brands"
+        ]
+      },
+      {
+        "company": "Shippeo",
+        "importance": "important",
+        "summary": "Shippeo homepage added stronger visibility, AI and automation, analytics and decision intelligence, and data quality / connectivity language and introduced connectivity / integrations messaging",
+        "signal_type": "website_change",
+        "page_slug": "homepage",
+        "source_title": "Shippeo homepage added stronger visibility, AI and automation, analytics and decision intelligence, and data quality / connectivity language and introduced connectivity / integrations messaging -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_url": "https://www.shippeo.com/",
+        "evidence": [
+          "K e ep shipm e nts, op e rations, and your promis e s on tr a ck.",
+          "Connec t ed op e rations."
         ]
       }
     ],
+    "watch_items": [],
     "recent_signal_history": [
+      {
+        "detected_date": "2026-12-02",
+        "company": "Shippeo",
+        "importance": "important",
+        "signal_type": "website change",
+        "summary": "Shippeo homepage added stronger visibility, AI and automation, analytics and decision intelligence, and data quality / connectivity language and introduced connectivity / integrations messaging",
+        "source_url": "https://www.shippeo.com/"
+      },
       {
         "detected_date": "2026-12-01",
         "company": "Project44",
@@ -383,40 +402,36 @@
         "signal_type": "status change",
         "summary": "Transporeon status page returned to all systems operational.",
         "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
-      },
-      {
-        "detected_date": "2026-11-19",
-        "company": "Project44",
-        "importance": "important",
-        "signal_type": "website change",
-        "summary": "Project44 solutions page added stronger AI and automation, platform / control tower, optimization / procurement, execution and workflow, and data quality / connectivity language and introduced order management and connectivity / integrations messaging",
-        "source_url": "https://www.project44.com/industries/"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261201T044557+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-01.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261202T044602+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-02.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W49",
-    "week_end_date": "2026-12-01",
+    "week_end_date": "2026-12-02",
     "freshness": "current",
-    "status_note": "Project44 is signaling AI positioning around unknown.",
+    "status_note": "Project44 is reinforcing a stronger optimization procurement execution motif through AI positioning.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
-      "Project44 is signaling AI positioning around unknown.",
+      "Project44 is reinforcing a stronger optimization procurement execution motif through AI positioning.",
       "Current working thesis: AI-led positioning is increasingly being used to reframe logistics software from monitoring toward decision support.",
       "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "change_label": "Signal set changed",
     "change_detail": "The underlying strategic signal set differs from the prior weekly run.",
     "executive_takeaways": [
+      "Project44 is reinforcing a stronger optimization procurement execution motif through AI positioning.",
+      "Shippeo is signaling AI positioning around in transit visibility.",
       "Project44 is signaling AI positioning around unknown."
     ],
     "strategic_movements": [
+      "Project44 (direct competitor) is pushing AI positioning around procurement and tendering with the claimed outcome of faster decisions.",
+      "Shippeo (direct competitor) is pushing AI positioning around in transit visibility with the claimed outcome of faster decisions.",
       "Project44 (direct competitor) is pushing AI positioning."
     ],
     "team_implications": [
@@ -447,34 +462,48 @@
     "watch_source_total": 17,
     "reference_source_observed": 0,
     "reference_source_total": 2,
-    "important_signal_count": 2,
+    "important_signal_count": 4,
     "active_theses": [
       "AI-led positioning is increasingly being used to reframe logistics software from monitoring toward decision support."
     ],
     "top_signals": [
       {
         "entity_name": "Project44",
-        "source_title": "Project44 status page returned to all systems operational.",
+        "source_title": "Project44 homepage added stronger optimization / procurement, execution and workflow, analytics and decision intelligence, and data quality / connectivity language and introduced TMS and analytics messaging -> suggests expansion beyond tracking into procurement or optimization",
         "source_layer": "direct competitor",
         "strategic_move": "AI positioning",
-        "workflow_scope": "unknown",
-        "claimed_outcome": "unknown",
+        "workflow_scope": "procurement and tendering",
+        "claimed_outcome": "faster decisions",
         "importance_tier": "important",
         "confidence": "high",
-        "evidence_excerpt": "Project44 status page returned to all systems operational. All Systems Operational",
+        "evidence_excerpt": "Project44 homepage added stronger optimization / procurement, execution and workflow, analytics and decision intelligence, and data quality / connectivity language and introduced TMS and analytics messaging ->...",
+        "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
+        "emerging_motif": "stronger optimization procurement execution",
+        "source_url": "https://www.project44.com/"
+      },
+      {
+        "entity_name": "Shippeo",
+        "source_title": "Shippeo homepage added stronger visibility, AI and automation, analytics and decision intelligence, and data quality / connectivity language and introduced connectivity / integrations messaging -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_layer": "direct competitor",
+        "strategic_move": "AI positioning",
+        "workflow_scope": "in transit visibility",
+        "claimed_outcome": "faster decisions",
+        "importance_tier": "important",
+        "confidence": "high",
+        "evidence_excerpt": "Shippeo homepage added stronger visibility, AI and automation, analytics and decision intelligence, and data quality / connectivity language and introduced connectivity / integrations messaging -> suggests a shift...",
         "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
         "emerging_motif": "unknown",
-        "source_url": "https://status.project44.com/api/v2/summary.json"
+        "source_url": "https://www.shippeo.com/"
       }
     ],
     "recent_history": [
       {
         "week_label": "2026-W49",
-        "week_end_date": "2026-12-01",
-        "takeaway": "Project44 is signaling AI positioning around unknown.",
-        "signal_count": "2",
+        "week_end_date": "2026-12-02",
+        "takeaway": "Project44 is reinforcing a stronger optimization procurement execution motif through AI positioning.",
+        "signal_count": "4",
         "active_thesis_count": "1",
-        "signal_signature": "Project44|direct_competitor|status_change|0bdd376d6cb39ad3e88303ea6049a1ae3bcc8765 || Project44|direct_competitor|ai_positioning|45e916bc9dbba1e6feaca5cdfb16c5220a71f3f1",
+        "signal_signature": "Project44|direct_competitor|workflow_expansion|c469815bcd2e26818cf231ffb31ee96e672edf1f || Shippeo|direct_competitor|partnership|25aa943e933b28ea810956b1973b3aff70af094c || Project44|direct_competitor|status_change|0bdd376d6cb39ad3e88303ea6049a1ae3bcc8765 || Project44|direct_competitor|ai_positioning|45e916bc9dbba1e6feaca5cdfb16c5220a71f3f1",
         "observed_source_count": "6",
         "total_source_count": "17"
       },
