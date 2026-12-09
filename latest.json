@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-08T19:47:23+00:00",
-  "requested_date": "2026-12-09",
+  "built_at": "2026-12-09T19:47:05+00:00",
+  "requested_date": "2026-12-10",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,10 +15,10 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-09",
+    "requested_date": "2026-12-10",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte.",
+      "Lead daily item: Suez Return Reshapes Empty Container Planning.",
       "Competitor watch: Baseline unchanged.",
       "Weekly strategy: Signal set changed."
     ],
@@ -26,7 +26,7 @@
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-09",
+        "report_label": "2026-12-10",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-09",
+        "report_label": "2026-12-10",
         "freshness": "current",
         "change_label": "Baseline unchanged",
         "summary": "No peer moved far enough to change the current competitive picture this run.",
-        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 2 days ago.",
+        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 3 days ago.",
         "href": "competitor-watch.html"
       },
       {
@@ -64,78 +64,63 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-09",
-    "last_updated": "2026-12-09 04:45",
+    "report_date": "2026-12-10",
+    "last_updated": "2026-12-10 04:45",
     "freshness": "current",
-    "status_note": "Market watch is led by Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte.",
+    "status_note": "Market watch is led by Suez Return Reshapes Empty Container Planning.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte.",
+      "Lead market story: Suez Return Reshapes Empty Container Planning.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-09",
+      "report_date": "2026-12-10",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte; Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals; Cyberattack Disrupts Operations at South African Container Terminals",
+      "headline": "Suez Return Reshapes Empty Container Planning; Asia-Europe rail freight hit by border bans in both directions; Beyond Suez: How container carriers are reshaping the Red Sea market",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte",
+    "headline": "Suez Return Reshapes Empty Container Planning",
     "key_news_radar": [
       {
-        "title": "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte",
-        "summary": "The fire in a hydrogen pipeline on Rotterdam’s Maasvlakte has been extinguished, Gasunie confirmed on Tuesday morning.",
-        "source": "WorldCargo News",
-        "timestamp": "2026-12-08T08:57:42+00:00",
-        "confidence": "high",
-        "link": "https://www.worldcargonews.com/news/2026/12/hydrogen-fire-extinguished-leaving-logistics-backlog-at-maasvlakte/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "worldcargo_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
-        "summary": "Image for representation purposes only A hydrogen pipeline fire forced the closure of the Maasvlakte area of the Port of Rotterdam in the Netherlands and halted road, rail and term",
-        "source": "Marine Insight",
-        "timestamp": "2026-12-08T13:30:30+00:00",
-        "confidence": "medium",
-        "link": "https://www.marineinsight.com/hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte/?utm_source=rss&utm_medium=rss&utm_campaign=hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "marine_insight",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
-        "summary": "Bluecore Energy, a maritime nuclear energy company developing compact, water-cooled nuclear power systems, announced progress with Idaho National Laboratory (INL), as well as with",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-07T22:22:20+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": [
-          "monitoring_feeds_via_shippers_association_on_inoreader"
-        ]
-      },
-      {
-        "title": "C.H. Robinson highlights freight capacity shifts and trade uncertainty heading into 2027",
-        "summary": "Robinson has released its December 2026 Edge Report, highlighting changing transportation capacity, easing ocean freight rates, rising inland transportation costs and uncertainty s",
+        "title": "Suez Return Reshapes Empty Container Planning",
+        "summary": "Carriers are shifting services back to the Suez route, trimming as much as two weeks from Asia-Europe round trips, according to an analysis by Asparuh Koev, chief executive of Tran",
         "source": "Monitoring Feeds via Shippers Association on Inoreader",
-        "timestamp": "2026-12-08T13:09:18+00:00",
+        "timestamp": "2026-12-09T09:22:46+00:00",
         "confidence": "high",
-        "link": "https://container-news.com/c-h-robinson-highlights-freight-capacity-shifts-and-trade-uncertainty-heading-into-2027/",
+        "link": "https://www.globaltrademag.com/suez-return-reshapes-empty-container-planning/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Asia-Europe rail freight hit by border bans in both directions",
+        "summary": "Rail freight between Central Asia and Belarus (through Russia and to Europe) is facing restrictions in both directions.",
+        "source": "RailFreight.com",
+        "timestamp": "2026-12-09T10:04:12+00:00",
+        "confidence": "medium",
+        "link": "https://www.railfreight.com/railfreight/2026/12/09/asia-europe-rail-freight-hit-by-border-bans-in-both-directions/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "railfreight",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Beyond Suez: How container carriers are reshaping the Red Sea market",
+        "summary": "The debate over the return of container shipping to the Suez Canal often overlooks another important development.",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-12-09T11:03:17+00:00",
+        "confidence": "high",
+        "link": "https://container-news.com/beyond-suez-how-container-carriers-are-reshaping-the-red-sea-market/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
@@ -145,17 +130,32 @@
         ]
       },
       {
-        "title": "Saudi Arabia Launches New Ports And Logistics Company To Attract $13.2 Billion Investment",
-        "summary": "Image for representation purposes only Saudi Arabia’s Public Investment Fund (PIF) has launched a new company for ports and logistics which is expected to bring in over $13.2 billi",
-        "source": "Marine Insight",
-        "timestamp": "2026-12-08T13:29:48+00:00",
+        "title": "PSA Italy to handle over 2.5 million TEU in 2026",
+        "summary": "PSA Italy expects to end 2026 with 2,517,850 TEU handled across the four terminals it operates in Genoa, Venice and Padua, representing an increase of 21.45% compared with 2025.",
+        "source": "English Archives - TrasportoEuropa",
+        "timestamp": "2026-12-09T10:31:47+00:00",
         "confidence": "medium",
-        "link": "https://www.marineinsight.com/saudi-pif-global-ports-logistics-company/?utm_source=rss&utm_medium=rss&utm_campaign=saudi-pif-global-ports-logistics-company",
+        "link": "https://www.trasportoeuropa.it/english/psa-italy-to-handle-over-2-5-million-teu-in-2026/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "marine_insight",
+        "source_id": "english_archives_trasportoeuropa",
         "paywalled": false,
         "confirmed_by": []
+      },
+      {
+        "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+        "summary": "Container rates on Asia-Europe routes rose sharply this week, while trans-Pacific rates continued to ease from their peak.",
+        "source": "FreightWaves — News Section (longer history)",
+        "timestamp": "2026-12-08T18:54:27+00:00",
+        "confidence": "high",
+        "link": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "freightwaves_news",
+        "paywalled": false,
+        "confirmed_by": [
+          "monitoring_feeds_via_shippers_association_on_inoreader"
+        ]
       }
     ],
     "hot_topics": [
@@ -165,15 +165,15 @@
       },
       {
         "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
-      },
-      {
-        "title": "",
         "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
       },
       {
         "title": "",
         "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
+      },
+      {
+        "title": "",
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
       }
     ],
     "business_angles": [
@@ -182,11 +182,11 @@
         "summary": ""
       },
       {
-        "title": "`Fuel / energy pressure` is running above its recent baseline across high-trust, trade-press coverage. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
         "summary": ""
       },
       {
-        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
+        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
         "summary": ""
       },
       {
@@ -196,6 +196,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-10",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Suez Return Reshapes Empty Container Planning; Asia-Europe rail freight hit by border bans in both directions; Beyond Suez: How container carriers are reshaping the Red Sea market",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-09",
         "write_now": "Maybe",
@@ -243,33 +251,25 @@
         "worth_attention_today": "5",
         "headline": "Hapag-Lloyd to make full return to Suez Canal in early 2027 : CEO; UK campaigners take on 206-hectare rail freight interchange near Warrington; LNG Tanker MT Glasgow With 2 Indian Seafarers Struck By Projectile In Strait Of Hormuz",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-03",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush; Importers risk $5,000 per late ISF as customs enforcement tightens; Cold chain logistics adds 120,000-square-foot refrigerated warehouse at Port of Wilmington, NC",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 312,
-      "high_trust": 78,
-      "trade_press": 234,
+      "total_items": 352,
+      "high_trust": 86,
+      "trade_press": 266,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-09.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-09.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-09.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-10.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-10.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-10.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-09",
-    "run_started_at": "2026-12-09T04:45:51+09:00",
+    "report_date": "2026-12-10",
+    "run_started_at": "2026-12-10T04:45:50+09:00",
     "freshness": "current",
     "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
     "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
@@ -280,12 +280,12 @@
       "Latest lower-signal item came from Transporeon: Transporeon status page shows degraded services: Data transmission (under maintenance)."
     ],
     "change_label": "Baseline unchanged",
-    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 2 days ago.",
+    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 3 days ago.",
     "targets_fetched": 28,
     "target_count": 28,
     "important_count": 0,
     "watch_count": 0,
-    "last_signal_label": "2 days ago",
+    "last_signal_label": "3 days ago",
     "company_summaries": [
       {
         "company": "Project44",
@@ -383,14 +383,14 @@
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261209T044551+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-09.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261210T044550+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-10.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W50",
-    "week_end_date": "2026-12-09",
+    "week_end_date": "2026-12-10",
     "freshness": "current",
     "status_note": "Transporeon is signaling unknown around unknown.",
     "sparse_explanation": "",
@@ -472,7 +472,7 @@
     "recent_history": [
       {
         "week_label": "2026-W50",
-        "week_end_date": "2026-12-09",
+        "week_end_date": "2026-12-10",
         "takeaway": "Transporeon is signaling unknown around unknown.",
         "signal_count": "2",
         "active_thesis_count": "0",
