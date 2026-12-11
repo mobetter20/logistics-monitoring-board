@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-10T19:47:39+00:00",
-  "requested_date": "2026-12-11",
+  "built_at": "2026-12-11T19:47:30+00:00",
+  "requested_date": "2026-12-12",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-11",
+    "requested_date": "2026-12-12",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: No crystal ball: Air cargo's 2026 and the road to 2027.",
-      "Competitor watch: Important change detected.",
+      "Lead daily item: ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay.",
+      "Competitor watch: Watch-level movement detected.",
       "Weekly strategy: Signal set changed."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-11",
+        "report_label": "2026-12-12",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-11",
+        "report_label": "2026-12-12",
         "freshness": "current",
-        "change_label": "Important change detected",
-        "summary": "Newest meaningful competitor move: Project44 Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging",
-        "supporting_note": "Project44 is driving the newest meaningful change in the peer set.",
+        "change_label": "Watch-level movement detected",
+        "summary": "Closest current peer watch item: Project44 Project44 homepage added stronger AI and automation and platform / control tower language",
+        "supporting_note": "Project44 is the closest thing to a live watch item in the current run.",
         "href": "competitor-watch.html"
       },
       {
@@ -49,7 +49,7 @@
         "report_label": "2026-W50",
         "freshness": "current",
         "change_label": "Signal set changed",
-        "summary": "Project44 is signaling AI positioning around end to end orchestration.",
+        "summary": "Shippeo is signaling AI positioning around in transit visibility.",
         "supporting_note": "The underlying strategic signal set differs from the prior weekly run.",
         "href": "strategy-brief.html"
       }
@@ -64,79 +64,37 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-11",
-    "last_updated": "2026-12-11 04:45",
+    "report_date": "2026-12-12",
+    "last_updated": "2026-12-12 04:45",
     "freshness": "current",
-    "status_note": "Market watch is led by No crystal ball: Air cargo's 2026 and the road to 2027.",
+    "status_note": "Market watch is led by ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: No crystal ball: Air cargo's 2026 and the road to 2027.",
+      "Lead market story: ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-11",
+      "report_date": "2026-12-12",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "No crystal ball: Air cargo's 2026 and the road to 2027; Maersk reflags ships in U.S. ahead of January port fee deadline; Police investigate possible arson after Maasvlakte hydrogen pipeline fire",
+      "headline": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back; ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay; Transport and logistics news - 10 December 2026",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "No crystal ball: Air cargo's 2026 and the road to 2027",
+    "headline": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
     "key_news_radar": [
       {
-        "title": "No crystal ball: Air cargo's 2026 and the road to 2027",
-        "summary": "Ask an air cargo leader what 2027 will bring and you will not get a neat forecast.",
-        "source": "The STAT Trade Times",
-        "timestamp": "2026-12-10T10:30:37+00:00",
-        "confidence": "medium",
-        "link": "https://www.stattimes.com/air-cargo/no-crystal-ball-air-cargos-2026-and-the-road-to-2027-12888101",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "stattimes",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Maersk reflags ships in U.S. ahead of January port fee deadline",
-        "summary": "Maersk, the world’s second-largest container line, has shifted several vessels to a United States registry as the Trump administration’s port charges on China-linked ships are set",
+        "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
+        "summary": "Members of ILWU Local 26, which represents about 250 port security watchmen at the Ports of Los Angeles and Long Beach, ratified a new contract with employers.",
         "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-10T16:15:16+00:00",
+        "timestamp": "2026-12-11T14:15:16+00:00",
         "confidence": "high",
-        "link": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": [
-          "monitoring_feeds_via_shippers_association_on_inoreader",
-          "s_news_via_shippers_association_on_inoreader"
-        ]
-      },
-      {
-        "title": "How Signal Priority Can Support Supply Chain Freight Networks",
-        "summary": "Supply chain transportation networks are absorbing cost pressure and congestion at the same time, and the combination is testing how much inefficiency they can tolerate.",
-        "source": "SupplyChainBrain",
-        "timestamp": "2026-12-10T08:00:00+00:00",
-        "confidence": "medium",
-        "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16425354/how-signal-priority-can-support-supply-chain-freight-networks",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "supplychainbrain_articles",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
-        "summary": "About 250 port security workers at the Ports of Los Angeles and Long Beach vote Thursday on whether to ratify a tentative contract.",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-09T21:15:59+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
+        "link": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
         "label": "Operational",
         "question_signal": "",
         "source_id": "freightwaves_news",
@@ -144,15 +102,54 @@
         "confirmed_by": []
       },
       {
-        "title": "Air cargo gains price competitiveness despite rising yields",
-        "summary": "Air cargo became more price-competitive against maritime transport in 2026 despite a sharp increase in cargo yields, as the Middle East conflict drove up ocean freight prices and i",
-        "source": "The STAT Trade Times",
-        "timestamp": "2026-12-10T15:38:40+00:00",
-        "confidence": "medium",
-        "link": "https://www.stattimes.com/air-cargo/air-cargo-gains-price-competitiveness-despite-rising-yields-12896737",
+        "title": "MSC, Maersk and CMA CGM vie for Panama’s new terminals",
+        "summary": "The terminal arms of MSC, Maersk and CMA CGM have qualified to compete for concessions to develop and operate two new container terminals at the Panama Canal, putting three of the",
+        "source": "WorldCargo News",
+        "timestamp": "2026-12-11T07:59:02+00:00",
+        "confidence": "high",
+        "link": "https://www.worldcargonews.com/news/2026/12/msc-maersk-and-cma-cgm-vie-for-panamas-new-terminals/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "stattimes",
+        "source_id": "worldcargo_news",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
+        "summary": "#fwtv_Us6LMABxU2U .fwtv-panel{border:1px solid #d0d0d0;padding:18px;border-radius:6px;line-height:1.6}#fwtv_Us6LMABxU2U .fwtv-panel p{margin:0 0 12px}#fwtv_Us6LMABxU2U .fwtv-note{f",
+        "source": "FreightWaves — News Section (longer history)",
+        "timestamp": "2026-12-10T19:44:11+00:00",
+        "confidence": "high",
+        "link": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "freightwaves_news",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Transport and logistics news - 10 December 2026",
+        "summary": "Gemini sets dates for full return to Suez On 2 December 2026, Maersk confirmed when the last three Asia-Europe services operated by the Gemini Cooperation, its alliance with Hapag-",
+        "source": "English Archives - TrasportoEuropa",
+        "timestamp": "2026-12-11T18:02:06+00:00",
+        "confidence": "medium",
+        "link": "https://www.trasportoeuropa.it/english/transport-and-logistics-news-10-december-2026/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "english_archives_trasportoeuropa",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Kalmar supplies DGT with refurbished straddle carriers",
+        "summary": "Kalmar has concluded an order with International Container Terminal Services, Inc.",
+        "source": "WorldCargo News",
+        "timestamp": "2026-12-11T09:37:36+00:00",
+        "confidence": "high",
+        "link": "https://www.worldcargonews.com/news/2026/12/kalmar-supplies-dgt-with-refurbished-straddle-carriers/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "worldcargo_news",
         "paywalled": false,
         "confirmed_by": []
       }
@@ -164,15 +161,15 @@
       },
       {
         "title": "",
+        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
+      },
+      {
+        "title": "",
         "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
       },
       {
         "title": "",
         "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
-      },
-      {
-        "title": "",
-        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
       }
     ],
     "business_angles": [
@@ -181,11 +178,11 @@
         "summary": ""
       },
       {
-        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
+        "title": "`Inland / intermodal spillover` is running above its recent baseline across high-trust, trade-press coverage. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
-        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
+        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
         "summary": ""
       },
       {
@@ -195,6 +192,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-12",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back; ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay; Transport and logistics news - 10 December 2026",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-11",
         "write_now": "Maybe",
@@ -242,47 +247,39 @@
         "worth_attention_today": "5",
         "headline": "Explosions Rock Russia’s Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat; Tanker Hit By Unknown Projectile Off UAE’s Fujairah As Engine Room Fire Injures Crew; Indian Seafarer Capt. Avhilash Rawat takes Mariners’ Voice to UN Security Council, Calls for Stronger Protection of Seafarers in Conflict Zones",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-05",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns; Uber Freight forecasts 12.5% jump in truckload contract rates in 2027; Why Freight Spot Rates Will Drop 30% by 2027",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 315,
-      "high_trust": 74,
-      "trade_press": 241,
+      "total_items": 293,
+      "high_trust": 81,
+      "trade_press": 212,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-11.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-11.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-11.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-12.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-12.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-12.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-11",
-    "run_started_at": "2026-12-11T04:45:52+09:00",
+    "report_date": "2026-12-12",
+    "run_started_at": "2026-12-12T04:45:54+09:00",
     "freshness": "current",
     "status_note": "Meaningful competitor movement is present in the latest monitor run.",
     "sparse_explanation": "",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "Newest meaningful competitor move: Project44 Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging",
+      "Closest current peer watch item: Project44 Project44 homepage added stronger AI and automation and platform / control tower language",
       "Across peers, analytics, decision intelligence, and AI remain the dominant narrative cluster."
     ],
-    "change_label": "Important change detected",
-    "change_detail": "Project44 is driving the newest meaningful change in the peer set.",
+    "change_label": "Watch-level movement detected",
+    "change_detail": "Project44 is the closest thing to a live watch item in the current run.",
     "targets_fetched": 28,
     "target_count": 28,
-    "important_count": 2,
-    "watch_count": 0,
+    "important_count": 0,
+    "watch_count": 1,
     "last_signal_label": "Today",
     "company_summaries": [
       {
@@ -328,36 +325,31 @@
         "count": "3"
       }
     ],
-    "important_changes": [
+    "important_changes": [],
+    "watch_items": [
       {
         "company": "Project44",
-        "importance": "important",
-        "summary": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging",
+        "importance": "watch",
+        "summary": "Project44 homepage added stronger AI and automation and platform / control tower language",
         "signal_type": "website_change",
         "page_slug": "homepage",
-        "source_title": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_title": "Project44 homepage added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support",
         "source_url": "https://www.project44.com/",
         "evidence": [
-          "Cyber Week 2026, unwrapped: three big questions after a record-setting week",
-          "project44 ranks first in Enterprise Visibility, marking 23 consecutive seasons of G2 recognition CHICAGO — December 9, 2026 — project44, the Decision Intelligence Platform for the modern supply chain, announced the company’s placement in the G2 Winter 2027 reports, ranking first among Enterprise Supply Chain Visibility platforms and second among Enterprise Transportation Management Systems (TMS).…"
-        ]
-      },
-      {
-        "company": "Shippeo",
-        "importance": "important",
-        "summary": "Shippeo press releases announced \"Retail Mars France strengthens retail partnerships through enhanced delivery visibility Improving supply chain transparency and data accuracy for more collaborative logistics. December 11, 2026 • 3 min read",
-        "signal_type": "press_announcement",
-        "page_slug": "press",
-        "source_title": "Retail Mars France strengthens retail partnerships through enhanced delivery visibility Improving supply chain transparency and data accuracy for more collaborative logistics. December 11, 2026 • 3 min read",
-        "source_url": "https://www.shippeo.com/resources/explore/customer-stories/mars-france",
-        "evidence": [
-          "Retail Mars France strengthens retail partnerships through enhanced delivery visibility Improving supply chain transparency and data accuracy for more collaborative logistics. December 11, 2026 • 3 min read",
-          "The shared visibility foundation is also opening up further opportunities. Mars France is exploring how the same data could support more accurate calculation of Scope 3 transport emissions, while continuing to build towards more transparent, autonomous and sustainable logistics w"
+          "Meet Mo, the AI harness for supply chains.",
+          "Real results from our agentic platform."
         ]
       }
     ],
-    "watch_items": [],
     "recent_signal_history": [
+      {
+        "detected_date": "2026-12-12",
+        "company": "Project44",
+        "importance": "watch",
+        "signal_type": "website change",
+        "summary": "Project44 homepage added stronger AI and automation and platform / control tower language",
+        "source_url": "https://www.project44.com/"
+      },
       {
         "detected_date": "2026-12-11",
         "company": "Project44",
@@ -397,43 +389,35 @@
         "signal_type": "status change",
         "summary": "Project44 status page shows active incident activity: FXFE Dispatch Response Processing (minor).",
         "source_url": "https://status.project44.com/api/v2/summary.json"
-      },
-      {
-        "detected_date": "2026-12-03",
-        "company": "Project44",
-        "importance": "watch",
-        "signal_type": "website change",
-        "summary": "Project44 platform page added stronger optimization / procurement language and introduced TMS messaging",
-        "source_url": "https://www.project44.com/platform/"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261211T044552+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-11.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261212T044554+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-12.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W50",
-    "week_end_date": "2026-12-11",
+    "week_end_date": "2026-12-12",
     "freshness": "current",
-    "status_note": "Project44 is signaling AI positioning around end to end orchestration.",
+    "status_note": "Shippeo is signaling AI positioning around in transit visibility.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
-      "Project44 is signaling AI positioning around end to end orchestration.",
+      "Shippeo is signaling AI positioning around in transit visibility.",
       "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "change_label": "Signal set changed",
     "change_detail": "The underlying strategic signal set differs from the prior weekly run.",
     "executive_takeaways": [
-      "Project44 is signaling AI positioning around end to end orchestration.",
       "Shippeo is signaling AI positioning around in transit visibility.",
+      "Project44 is signaling AI positioning around end to end orchestration.",
       "Transporeon is signaling unknown around unknown."
     ],
     "strategic_movements": [
-      "Project44 (direct competitor) is pushing AI positioning around end to end orchestration with the claimed outcome of faster decisions.",
       "Shippeo (direct competitor) is pushing AI positioning around in transit visibility with the claimed outcome of better visibility.",
+      "Project44 (direct competitor) is pushing AI positioning around end to end orchestration with the claimed outcome of reduced manual work.",
       "Transporeon (direct competitor) is pushing unknown.",
       "Transporeon (direct competitor) is pushing AI positioning."
     ],
@@ -470,20 +454,6 @@
     "active_theses": [],
     "top_signals": [
       {
-        "entity_name": "Project44",
-        "source_title": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging -> suggests a shift from visibility toward AI-led execution and decision support",
-        "source_layer": "direct competitor",
-        "strategic_move": "AI positioning",
-        "workflow_scope": "end to end orchestration",
-        "claimed_outcome": "faster decisions",
-        "importance_tier": "important",
-        "confidence": "high",
-        "evidence_excerpt": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging ->...",
-        "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
-        "emerging_motif": "unknown",
-        "source_url": "https://www.project44.com/"
-      },
-      {
         "entity_name": "Shippeo",
         "source_title": "Retail Mars France strengthens retail partnerships through enhanced delivery visibility Improving supply chain transparency and data accuracy for more collaborative logistics. December 11, 2026 • 3 min read",
         "source_layer": "direct competitor",
@@ -496,6 +466,20 @@
         "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
         "emerging_motif": "unknown",
         "source_url": "https://www.shippeo.com/resources/explore/customer-stories/mars-france"
+      },
+      {
+        "entity_name": "Project44",
+        "source_title": "Project44 homepage added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_layer": "direct competitor",
+        "strategic_move": "AI positioning",
+        "workflow_scope": "end to end orchestration",
+        "claimed_outcome": "reduced manual work",
+        "importance_tier": "important",
+        "confidence": "high",
+        "evidence_excerpt": "Project44 homepage added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support Meet Mo, the AI harness for supply chains.",
+        "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
+        "emerging_motif": "unknown",
+        "source_url": "https://www.project44.com/"
       },
       {
         "entity_name": "Transporeon",
@@ -529,11 +513,11 @@
     "recent_history": [
       {
         "week_label": "2026-W50",
-        "week_end_date": "2026-12-11",
-        "takeaway": "Project44 is signaling AI positioning around end to end orchestration.",
+        "week_end_date": "2026-12-12",
+        "takeaway": "Shippeo is signaling AI positioning around in transit visibility.",
         "signal_count": "4",
         "active_thesis_count": "0",
-        "signal_signature": "Project44|direct_competitor|ai_positioning|c2414dece48d921b66c586ad3f8381d22ca158d5 || Shippeo|direct_competitor|partnership|1c8c4896b03afa927b569a8393fdfe87cce3c127 || Transporeon|direct_competitor|status_change|80a08bc78590777cfd946448913364d3a2372299 || Transporeon|direct_competitor|ai_positioning|465858f3f2dbfba3df79749aeef9bf3ab8491374",
+        "signal_signature": "Shippeo|direct_competitor|partnership|1c8c4896b03afa927b569a8393fdfe87cce3c127 || Project44|direct_competitor|ai_positioning|c2414dece48d921b66c586ad3f8381d22ca158d5 || Transporeon|direct_competitor|status_change|80a08bc78590777cfd946448913364d3a2372299 || Transporeon|direct_competitor|ai_positioning|465858f3f2dbfba3df79749aeef9bf3ab8491374",
         "observed_source_count": "6",
         "total_source_count": "17"
       },
