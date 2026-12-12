@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-11T19:47:30+00:00",
-  "requested_date": "2026-12-12",
+  "built_at": "2026-12-12T19:47:28+00:00",
+  "requested_date": "2026-12-13",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-12",
+    "requested_date": "2026-12-13",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay.",
-      "Competitor watch: Watch-level movement detected.",
+      "Lead daily item: Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027.",
+      "Competitor watch: Important change detected.",
       "Weekly strategy: Signal set changed."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-12",
+        "report_label": "2026-12-13",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-12",
+        "report_label": "2026-12-13",
         "freshness": "current",
-        "change_label": "Watch-level movement detected",
-        "summary": "Closest current peer watch item: Project44 Project44 homepage added stronger AI and automation and platform / control tower language",
-        "supporting_note": "Project44 is the closest thing to a live watch item in the current run.",
+        "change_label": "Important change detected",
+        "summary": "Newest meaningful competitor move: GoComet GoComet press releases announced \"The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
+        "supporting_note": "GoComet is driving the newest meaningful change in the peer set.",
         "href": "competitor-watch.html"
       },
       {
@@ -49,7 +49,7 @@
         "report_label": "2026-W50",
         "freshness": "current",
         "change_label": "Signal set changed",
-        "summary": "Shippeo is signaling AI positioning around in transit visibility.",
+        "summary": "GoComet is signaling AI positioning around unknown.",
         "supporting_note": "The underlying strategic signal set differs from the prior weekly run.",
         "href": "strategy-brief.html"
       }
@@ -64,97 +64,103 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-12",
-    "last_updated": "2026-12-12 04:45",
+    "report_date": "2026-12-13",
+    "last_updated": "2026-12-13 04:45",
     "freshness": "current",
-    "status_note": "Market watch is led by ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay.",
+    "status_note": "Market watch is led by Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay.",
+      "Lead market story: Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-12",
+      "report_date": "2026-12-13",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back; ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay; Transport and logistics news - 10 December 2026",
+      "headline": "Container Rates Diverge as Service Quality Weakens; Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027; At Least 15 Containers Fall Into Sea As Iranian-Flagged Ship Lists At Kenya’s Lamu Port",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
+    "headline": "Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027",
     "key_news_radar": [
       {
-        "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
-        "summary": "Members of ILWU Local 26, which represents about 250 port security watchmen at the Ports of Los Angeles and Long Beach, ratified a new contract with employers.",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-11T14:15:16+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "MSC, Maersk and CMA CGM vie for Panama’s new terminals",
-        "summary": "The terminal arms of MSC, Maersk and CMA CGM have qualified to compete for concessions to develop and operate two new container terminals at the Panama Canal, putting three of the",
-        "source": "WorldCargo News",
-        "timestamp": "2026-12-11T07:59:02+00:00",
-        "confidence": "high",
-        "link": "https://www.worldcargonews.com/news/2026/12/msc-maersk-and-cma-cgm-vie-for-panamas-new-terminals/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "worldcargo_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
-        "summary": "#fwtv_Us6LMABxU2U .fwtv-panel{border:1px solid #d0d0d0;padding:18px;border-radius:6px;line-height:1.6}#fwtv_Us6LMABxU2U .fwtv-panel p{margin:0 0 12px}#fwtv_Us6LMABxU2U .fwtv-note{f",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-10T19:44:11+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Transport and logistics news - 10 December 2026",
-        "summary": "Gemini sets dates for full return to Suez On 2 December 2026, Maersk confirmed when the last three Asia-Europe services operated by the Gemini Cooperation, its alliance with Hapag-",
-        "source": "English Archives - TrasportoEuropa",
-        "timestamp": "2026-12-11T18:02:06+00:00",
+        "title": "Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027",
+        "summary": "Image for representation purposes only Iran has announced a 24-month Hormuz ban on ships that call at Israeli ports, which would begin on January 1, 2027.",
+        "source": "Marine Insight",
+        "timestamp": "2026-12-12T09:26:11+00:00",
         "confidence": "medium",
-        "link": "https://www.trasportoeuropa.it/english/transport-and-logistics-news-10-december-2026/",
+        "link": "https://www.marineinsight.com/hormuz-ban-israeli-ports/?utm_source=rss&utm_medium=rss&utm_campaign=hormuz-ban-israeli-ports",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "english_archives_trasportoeuropa",
+        "source_id": "marine_insight",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "Kalmar supplies DGT with refurbished straddle carriers",
-        "summary": "Kalmar has concluded an order with International Container Terminal Services, Inc.",
-        "source": "WorldCargo News",
-        "timestamp": "2026-12-11T09:37:36+00:00",
+        "title": "GAIL and NYK Line Strengthen Long-Term LNG Shipping Partnership",
+        "summary": "India’s state-owned gas utility GAIL (India) Limited and Japan’s NYK Line have reaffirmed their long-standing partnership in liquefied natural gas (LNG) transportation, while explo",
+        "source": "India Seatrade News",
+        "timestamp": "2026-12-11T19:38:11+00:00",
         "confidence": "high",
-        "link": "https://www.worldcargonews.com/news/2026/12/kalmar-supplies-dgt-with-refurbished-straddle-carriers/",
+        "link": "https://indiaseatradenews.com/gail-and-nyk-line-strengthen-long-term-lng-shipping-partnership/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "worldcargo_news",
+        "source_id": "india_seatrade_news",
         "paywalled": false,
         "confirmed_by": []
+      },
+      {
+        "title": "At Least 15 Containers Fall Into Sea As Iranian-Flagged Ship Lists At Kenya’s Lamu Port",
+        "summary": "Image Credit: Screengrab from YouTube Video Container ship MV Daisy developed a heavy list off Lamu Port in Kenya on December 9, which sent at least 15 containers tumbling into the",
+        "source": "Marine Insight",
+        "timestamp": "2026-12-12T09:19:41+00:00",
+        "confidence": "medium",
+        "link": "https://www.marineinsight.com/mv-daisy-containers-lamu-port/?utm_source=rss&utm_medium=rss&utm_campaign=mv-daisy-containers-lamu-port",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "marine_insight",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Hormuz Disruption Raises Concerns Over Higher Food Import Costs for India",
+        "summary": "Disruptions to shipping through the Strait of Hormuz are raising concerns over higher food import costs for India, as increasing freight rates and fuel prices threaten to push up t",
+        "source": "India Seatrade News",
+        "timestamp": "2026-12-11T19:39:08+00:00",
+        "confidence": "high",
+        "link": "https://indiaseatradenews.com/hormuz-disruption-raises-concerns-over-higher-food-import-costs-for-india/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "india_seatrade_news",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Container Rates Diverge as Service Quality Weakens",
+        "summary": "Ocean container spot rates on the Far East to Europe route continued to face upward pressure while the Far East to US trades saw downward pressure in the past week, according to Xe",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-12-12T10:02:19+00:00",
+        "confidence": "high",
+        "link": "https://www.globaltrademag.com/container-rates-diverge-as-service-quality-weakens/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": [
+          "s_news_via_shippers_association_on_inoreader"
+        ]
       }
     ],
     "hot_topics": [
+      {
+        "title": "",
+        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
+      },
       {
         "title": "",
         "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
@@ -165,24 +171,20 @@
       },
       {
         "title": "",
-        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
-      },
-      {
-        "title": "",
         "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
       }
     ],
     "business_angles": [
       {
-        "title": "`Fuel / energy pressure` is running above its recent baseline across high-trust, trade-press coverage. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "title": "`Hormuz / Middle East disruption` is still present across high-trust, trade-press coverage, but below recent baseline. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
         "summary": ""
       },
       {
-        "title": "`Inland / intermodal spillover` is running above its recent baseline across high-trust, trade-press coverage. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
+        "title": "`Fuel / energy pressure` is still present across high-trust, trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
         "summary": ""
       },
       {
-        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
+        "title": "`Inland / intermodal spillover` is still present across high-trust, trade-press coverage, but below recent baseline. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
@@ -192,6 +194,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-13",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Container Rates Diverge as Service Quality Weakens; Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027; At Least 15 Containers Fall Into Sea As Iranian-Flagged Ship Lists At Kenya’s Lamu Port",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-12",
         "write_now": "Maybe",
@@ -239,52 +249,44 @@
         "worth_attention_today": "5",
         "headline": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways; Before You Hand a Load to a New Broker, Check Its $75,000 Bond on FMCSA’s Record; Maersk routes cargo via Indjija and Leget amid Rijeka congestion",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-06",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Explosions Rock Russia’s Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat; Tanker Hit By Unknown Projectile Off UAE’s Fujairah As Engine Room Fire Injures Crew; Indian Seafarer Capt. Avhilash Rawat takes Mariners’ Voice to UN Security Council, Calls for Stronger Protection of Seafarers in Conflict Zones",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 293,
-      "high_trust": 81,
-      "trade_press": 212,
+      "total_items": 123,
+      "high_trust": 36,
+      "trade_press": 87,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-12.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-12.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-12.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-13.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-13.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-13.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-12",
-    "run_started_at": "2026-12-12T04:45:54+09:00",
+    "report_date": "2026-12-13",
+    "run_started_at": "2026-12-13T04:45:58+09:00",
     "freshness": "current",
     "status_note": "Meaningful competitor movement is present in the latest monitor run.",
     "sparse_explanation": "",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "Closest current peer watch item: Project44 Project44 homepage added stronger AI and automation and platform / control tower language",
+      "Newest meaningful competitor move: GoComet GoComet press releases announced \"The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
       "Across peers, analytics, decision intelligence, and AI remain the dominant narrative cluster."
     ],
-    "change_label": "Watch-level movement detected",
-    "change_detail": "Project44 is the closest thing to a live watch item in the current run.",
+    "change_label": "Important change detected",
+    "change_detail": "GoComet is driving the newest meaningful change in the peer set.",
     "targets_fetched": 28,
     "target_count": 28,
-    "important_count": 0,
-    "watch_count": 1,
+    "important_count": 1,
+    "watch_count": 4,
     "last_signal_label": "Today",
     "company_summaries": [
       {
         "company": "Project44",
-        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement."
+        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement. Status page: Service Under Maintenance."
       },
       {
         "company": "FourKites",
@@ -325,23 +327,106 @@
         "count": "3"
       }
     ],
-    "important_changes": [],
+    "important_changes": [
+      {
+        "company": "GoComet",
+        "importance": "important",
+        "summary": "GoComet press releases announced \"The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
+        "signal_type": "press_announcement",
+        "page_slug": "press",
+        "source_title": "The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
+        "source_url": "https://www.gocomet.com/",
+        "evidence": [
+          "The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
+          "One architecture connecting your products, your AI agents, your data, and your off-platform partners into a single adaptive workflow."
+        ]
+      }
+    ],
     "watch_items": [
+      {
+        "company": "GoComet",
+        "importance": "watch",
+        "summary": "GoComet homepage added stronger AI and automation and platform / control tower language",
+        "signal_type": "website_change",
+        "page_slug": "homepage",
+        "source_title": "GoComet homepage added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_url": "https://www.gocomet.com/",
+        "evidence": [
+          "AI-Native Control Platform for Global Supply Chains Automate the manual coordination behind logistics workflows.",
+          "The AI-Native Control Platform for Global Supply Chains."
+        ]
+      },
+      {
+        "company": "GoComet",
+        "importance": "watch",
+        "summary": "GoComet platform page added stronger AI and automation and platform / control tower language",
+        "signal_type": "website_change",
+        "page_slug": "platform",
+        "source_title": "GoComet platform page added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_url": "https://www.gocomet.com/logistics-control-tower",
+        "evidence": [
+          "The AI-Native Control Platform for Global Supply Chains."
+        ]
+      },
+      {
+        "company": "GoComet",
+        "importance": "watch",
+        "summary": "GoComet solutions page added stronger AI and automation and platform / control tower language",
+        "signal_type": "website_change",
+        "page_slug": "solutions",
+        "source_title": "GoComet solutions page added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support",
+        "source_url": "https://www.gocomet.com/freight-management-software",
+        "evidence": [
+          "The AI-Native Control Platform for Global Supply Chains."
+        ]
+      },
       {
         "company": "Project44",
         "importance": "watch",
-        "summary": "Project44 homepage added stronger AI and automation and platform / control tower language",
-        "signal_type": "website_change",
-        "page_slug": "homepage",
-        "source_title": "Project44 homepage added stronger AI and automation and platform / control tower language -> suggests a shift from visibility toward AI-led execution and decision support",
-        "source_url": "https://www.project44.com/",
+        "summary": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "signal_type": "status_change",
+        "page_slug": "status",
+        "source_title": "Project44 status page shows degraded services: Ocean Carrier (under maintenance) and Upstream Network Providers (under maintenance).",
+        "source_url": "https://status.project44.com/api/v2/summary.json",
         "evidence": [
-          "Meet Mo, the AI harness for supply chains.",
-          "Real results from our agentic platform."
+          "Service Under Maintenance",
+          "Ocean Carrier (under maintenance)"
         ]
       }
     ],
     "recent_signal_history": [
+      {
+        "detected_date": "2026-12-13",
+        "company": "GoComet",
+        "importance": "important",
+        "signal_type": "press announcement",
+        "summary": "GoComet press releases announced \"The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
+        "source_url": "https://www.gocomet.com/"
+      },
+      {
+        "detected_date": "2026-12-13",
+        "company": "GoComet",
+        "importance": "watch",
+        "signal_type": "website change",
+        "summary": "GoComet homepage added stronger AI and automation and platform / control tower language",
+        "source_url": "https://www.gocomet.com/"
+      },
+      {
+        "detected_date": "2026-12-13",
+        "company": "GoComet",
+        "importance": "watch",
+        "signal_type": "website change",
+        "summary": "GoComet platform page added stronger AI and automation and platform / control tower language",
+        "source_url": "https://www.gocomet.com/logistics-control-tower"
+      },
+      {
+        "detected_date": "2026-12-13",
+        "company": "GoComet",
+        "importance": "watch",
+        "signal_type": "website change",
+        "summary": "GoComet solutions page added stronger AI and automation and platform / control tower language",
+        "source_url": "https://www.gocomet.com/freight-management-software"
+      },
       {
         "detected_date": "2026-12-12",
         "company": "Project44",
@@ -357,69 +442,39 @@
         "signal_type": "website change",
         "summary": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, optimization / procurement, and analytics and decision intelligence language and introduced TMS and analytics messaging",
         "source_url": "https://www.project44.com/"
-      },
-      {
-        "detected_date": "2026-12-11",
-        "company": "Shippeo",
-        "importance": "important",
-        "signal_type": "press announcement",
-        "summary": "Shippeo press releases announced \"Retail Mars France strengthens retail partnerships through enhanced delivery visibility Improving supply chain transparency and data accuracy for more collaborative logistics. December 11, 2026 • 3 min read",
-        "source_url": "https://www.shippeo.com/resources/explore/customer-stories/mars-france"
-      },
-      {
-        "detected_date": "2026-12-07",
-        "company": "Transporeon",
-        "importance": "minor",
-        "signal_type": "status change",
-        "summary": "Transporeon status page shows degraded services: Data transmission (under maintenance).",
-        "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
-      },
-      {
-        "detected_date": "2026-12-04",
-        "company": "Transporeon",
-        "importance": "watch",
-        "signal_type": "status change",
-        "summary": "Transporeon status page returned to all systems operational.",
-        "source_url": "https://transporeon.statuspage.io/api/v2/summary.json"
-      },
-      {
-        "detected_date": "2026-12-03",
-        "company": "Project44",
-        "importance": "important",
-        "signal_type": "status change",
-        "summary": "Project44 status page shows active incident activity: FXFE Dispatch Response Processing (minor).",
-        "source_url": "https://status.project44.com/api/v2/summary.json"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261212T044554+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-12.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261213T044558+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-13.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W50",
-    "week_end_date": "2026-12-12",
+    "week_end_date": "2026-12-13",
     "freshness": "current",
-    "status_note": "Shippeo is signaling AI positioning around in transit visibility.",
+    "status_note": "GoComet is signaling AI positioning around unknown.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
-      "Shippeo is signaling AI positioning around in transit visibility.",
+      "GoComet is signaling AI positioning around unknown.",
+      "Current working thesis: AI-led positioning is increasingly being used to reframe logistics software from monitoring toward decision support.",
       "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "change_label": "Signal set changed",
     "change_detail": "The underlying strategic signal set differs from the prior weekly run.",
     "executive_takeaways": [
+      "GoComet is signaling AI positioning around unknown.",
       "Shippeo is signaling AI positioning around in transit visibility.",
-      "Project44 is signaling AI positioning around end to end orchestration.",
-      "Transporeon is signaling unknown around unknown."
+      "GoComet is signaling AI positioning around end to end orchestration."
     ],
     "strategic_movements": [
+      "GoComet (direct competitor) is pushing AI positioning with the claimed outcome of reduced manual work.",
       "Shippeo (direct competitor) is pushing AI positioning around in transit visibility with the claimed outcome of better visibility.",
+      "GoComet (direct competitor) is pushing AI positioning around end to end orchestration with the claimed outcome of reduced manual work.",
       "Project44 (direct competitor) is pushing AI positioning around end to end orchestration with the claimed outcome of reduced manual work.",
-      "Transporeon (direct competitor) is pushing unknown.",
-      "Transporeon (direct competitor) is pushing AI positioning."
+      "Transporeon (direct competitor) is pushing unknown."
     ],
     "team_implications": [
       "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
@@ -450,9 +505,25 @@
     "watch_source_total": 17,
     "reference_source_observed": 0,
     "reference_source_total": 2,
-    "important_signal_count": 4,
-    "active_theses": [],
+    "important_signal_count": 8,
+    "active_theses": [
+      "AI-led positioning is increasingly being used to reframe logistics software from monitoring toward decision support."
+    ],
     "top_signals": [
+      {
+        "entity_name": "GoComet",
+        "source_title": "The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
+        "source_layer": "direct competitor",
+        "strategic_move": "AI positioning",
+        "workflow_scope": "unknown",
+        "claimed_outcome": "reduced manual work",
+        "importance_tier": "important",
+        "confidence": "high",
+        "evidence_excerpt": "GoComet press releases announced \"The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.\" -> signals a stronger AI / automation narrative The...",
+        "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
+        "emerging_motif": "unknown",
+        "source_url": "https://www.gocomet.com/"
+      },
       {
         "entity_name": "Shippeo",
         "source_title": "Retail Mars France strengthens retail partnerships through enhanced delivery visibility Improving supply chain transparency and data accuracy for more collaborative logistics. December 11, 2026 • 3 min read",
@@ -513,11 +584,11 @@
     "recent_history": [
       {
         "week_label": "2026-W50",
-        "week_end_date": "2026-12-12",
-        "takeaway": "Shippeo is signaling AI positioning around in transit visibility.",
-        "signal_count": "4",
-        "active_thesis_count": "0",
-        "signal_signature": "Shippeo|direct_competitor|partnership|1c8c4896b03afa927b569a8393fdfe87cce3c127 || Project44|direct_competitor|ai_positioning|c2414dece48d921b66c586ad3f8381d22ca158d5 || Transporeon|direct_competitor|status_change|80a08bc78590777cfd946448913364d3a2372299 || Transporeon|direct_competitor|ai_positioning|465858f3f2dbfba3df79749aeef9bf3ab8491374",
+        "week_end_date": "2026-12-13",
+        "takeaway": "GoComet is signaling AI positioning around unknown.",
+        "signal_count": "8",
+        "active_thesis_count": "1",
+        "signal_signature": "GoComet|direct_competitor|product_update|1636fe4b3f4c258ab0aa8665822e67aa8cad086d || Shippeo|direct_competitor|partnership|1c8c4896b03afa927b569a8393fdfe87cce3c127 || GoComet|direct_competitor|ai_positioning|152498323d643b3f9f3eed45caf154d0c9e17af1 || GoComet|direct_competitor|ai_positioning|36ea8b6cc950263f1cffcd6aa9a1662abc4ecbb1 || GoComet|direct_competitor|ai_positioning|5ae80143502def3ef3d3a7e3c18be4889f2a120a",
         "observed_source_count": "6",
         "total_source_count": "17"
       },
