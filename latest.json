@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-15T19:48:01+00:00",
-  "requested_date": "2026-12-16",
+  "built_at": "2026-12-16T19:47:57+00:00",
+  "requested_date": "2026-12-17",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-16",
+    "requested_date": "2026-12-17",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: DP World more than doubles reefer capacity in Jeddah.",
-      "Competitor watch: Watch-level movement detected.",
+      "Lead daily item: IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?.",
+      "Competitor watch: Baseline unchanged.",
       "Weekly strategy: Signal set changed."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-16",
+        "report_label": "2026-12-17",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-16",
+        "report_label": "2026-12-17",
         "freshness": "current",
-        "change_label": "Watch-level movement detected",
-        "summary": "Closest current peer watch item: Shippeo Shippeo homepage added stronger platform / control tower language",
-        "supporting_note": "Shippeo is the closest thing to a live watch item in the current run.",
+        "change_label": "Baseline unchanged",
+        "summary": "No peer moved far enough to change the current competitive picture this run.",
+        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 1 day ago.",
         "href": "competitor-watch.html"
       },
       {
@@ -64,63 +64,52 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-16",
-    "last_updated": "2026-12-16 04:46",
+    "report_date": "2026-12-17",
+    "last_updated": "2026-12-17 04:46",
     "freshness": "current",
-    "status_note": "Market watch is led by DP World more than doubles reefer capacity in Jeddah.",
+    "status_note": "Market watch is led by IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: DP World more than doubles reefer capacity in Jeddah.",
+      "Lead market story: IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-16",
+      "report_date": "2026-12-17",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "DP World more than doubles reefer capacity in Jeddah; Global container ship schedule reliability falls to 22%, lowest since June 2022; Maersk seeks to expand container rail services in Morocco",
+      "headline": "IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?; Bad brakes, busted tires and bogus credentials: Truck safety violations mount; UTLX presses antidumping trade case on Mexican rail tank cars",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "DP World more than doubles reefer capacity in Jeddah",
+    "headline": "IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?",
     "key_news_radar": [
       {
-        "title": "DP World more than doubles reefer capacity in Jeddah",
-        "summary": "DP World has announced that it has increased the number of reefer container power connections at Jeddah Islamic Port’s South Container Terminal to 5,000 from 2,300, more than doubl",
-        "source": "WorldCargo News",
-        "timestamp": "2026-12-15T08:02:01+00:00",
+        "title": "IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?",
+        "summary": "The competition for a role in the India-Middle East-Europe Economic Corridor (IMEC) is gaining momentum across the Mediterranean.",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-12-16T11:05:27+00:00",
         "confidence": "high",
-        "link": "https://www.worldcargonews.com/news/2026/12/dp-world-more-than-doubles-reefer-capacity-in-jeddah/",
+        "link": "https://container-news.com/imec-which-mediterranean-ports-stand-to-benefit-from-the-emerging-trade-corridor/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "worldcargo_news",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
         "paywalled": false,
-        "confirmed_by": []
+        "confirmed_by": [
+          "container_news"
+        ]
       },
       {
-        "title": "Maersk seeks to expand container rail services in Morocco",
-        "summary": "Maersk aims to increase the share of containers transported by rail in Morocco through a memorandum of understanding signed on 24 November 2026 in Rabat between the Office National",
-        "source": "English Archives - TrasportoEuropa",
-        "timestamp": "2026-12-15T11:31:03+00:00",
-        "confidence": "medium",
-        "link": "https://www.trasportoeuropa.it/english/maersk-seeks-to-expand-container-rail-services-in-morocco/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "english_archives_trasportoeuropa",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
-        "summary": "Global container schedule reliability fell for a sixth straight month in November, as on-time arrivals dropped to 22%, the lowest monthly average since June 2022.",
+        "title": "Bad brakes, busted tires and bogus credentials: Truck safety violations mount",
+        "summary": "A tractor-trailer hauling oversized logging equipment struck a railroad bridge in New York, a runaway truck wheel hit three vehicles in Canada and police in Oregon sidelined more t",
         "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-15T17:45:08+00:00",
+        "timestamp": "2026-12-15T21:48:13+00:00",
         "confidence": "high",
-        "link": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
+        "link": "https://www.freightwaves.com/news/bad-brakes-busted-tires-and-bogus-credentials-truck-safety-violations-mount",
         "label": "Operational",
         "question_signal": "",
         "source_id": "freightwaves_news",
@@ -128,12 +117,25 @@
         "confirmed_by": []
       },
       {
-        "title": "Rastatt tunnel opens on the Karlsruhe-Basel railway",
-        "summary": "On Friday 4 December 2026, Deutsche Bahn inaugurated the Rastatt tunnel, a 4,270-metre railway tunnel that runs beneath the Baden-Württemberg town on the Karlsruhe-Basel line.",
+        "title": "UTLX presses antidumping trade case on Mexican rail tank cars",
+        "summary": "In a rare open letter, Union Tank Car Company President Neil Finn updated customers on the trade remedy petitions that UTLX Manufacturing LLC filed against railway tank car imports",
+        "source": "FreightWaves — News Section (longer history)",
+        "timestamp": "2026-12-16T12:00:00+00:00",
+        "confidence": "high",
+        "link": "https://www.freightwaves.com/news/utlx-presses-antidumping-trade-case-on-mexican-rail-tank-cars",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "freightwaves_news",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Pirates open fire on tanker in the Gulf of Aden",
+        "summary": "Five men aboard a skiff, several shots fired and an immediate response from the onboard security team: the attack on a tanker on the morning of Friday 11 December 2026, approximate",
         "source": "English Archives - TrasportoEuropa",
-        "timestamp": "2026-12-15T11:13:25+00:00",
+        "timestamp": "2026-12-16T10:49:38+00:00",
         "confidence": "medium",
-        "link": "https://www.trasportoeuropa.it/english/rastatt-tunnel-opens-on-the-karlsruhe-basel-railway/",
+        "link": "https://www.trasportoeuropa.it/english/pirates-open-fire-on-tanker-in-the-gulf-of-aden/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "english_archives_trasportoeuropa",
@@ -141,15 +143,15 @@
         "confirmed_by": []
       },
       {
-        "title": "Hugo Trumpy partners with Samawat on Italy-Libya route",
-        "summary": "On 7 December 2026, HT Agenzia Marittima e Spedizioni, the freight forwarding and logistics company of Genoa-based Hugo Trumpy Group, and Samawat Maritime, a Tripoli-based freight",
-        "source": "English Archives - TrasportoEuropa",
-        "timestamp": "2026-12-15T10:41:52+00:00",
+        "title": "Qatar’s LNG Carrier Al Kharsaah Hit By Unidentified Object In Strait Of Hormuz",
+        "summary": "Image for representation purposes only LNG carrier Al Kharsaah sustained damage on December 14 when an unidentified object struck it in the Strait of Hormuz.",
+        "source": "Marine Insight",
+        "timestamp": "2026-12-16T12:11:56+00:00",
         "confidence": "medium",
-        "link": "https://www.trasportoeuropa.it/english/hugo-trumpy-partners-with-samawat-on-italy-libya-route/",
+        "link": "https://www.marineinsight.com/al-kharsaah-lng-carrier-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=al-kharsaah-lng-carrier-hormuz",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "english_archives_trasportoeuropa",
+        "source_id": "marine_insight",
         "paywalled": false,
         "confirmed_by": []
       }
@@ -157,7 +159,11 @@
     "hot_topics": [
       {
         "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
+        "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
+      },
+      {
+        "title": "",
+        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
       },
       {
         "title": "",
@@ -165,24 +171,20 @@
       },
       {
         "title": "",
-        "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
-      },
-      {
-        "title": "",
-        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
       }
     ],
     "business_angles": [
       {
-        "title": "`Fuel / energy pressure` is running above its recent baseline across high-trust, trade-press coverage. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
+        "summary": ""
+      },
+      {
+        "title": "`Inland / intermodal spillover` is running above its recent baseline across high-trust, trade-press coverage. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
         "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
-        "summary": ""
-      },
-      {
-        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
         "summary": ""
       },
       {
@@ -192,6 +194,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-17",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "IMEC: Which Mediterranean ports stand to benefit from the emerging trade corridor?; Bad brakes, busted tires and bogus credentials: Truck safety violations mount; UTLX presses antidumping trade case on Mexican rail tank cars",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-16",
         "write_now": "Maybe",
@@ -239,48 +249,41 @@
         "worth_attention_today": "5",
         "headline": "No crystal ball: Air cargo's 2026 and the road to 2027; Maersk reflags ships in U.S. ahead of January port fee deadline; Police investigate possible arson after Maasvlakte hydrogen pipeline fire",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-10",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Suez Return Reshapes Empty Container Planning; Asia-Europe rail freight hit by border bans in both directions; Beyond Suez: How container carriers are reshaping the Red Sea market",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 320,
-      "high_trust": 71,
-      "trade_press": 249,
+      "total_items": 354,
+      "high_trust": 92,
+      "trade_press": 262,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-16.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-16.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-16.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-17.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-17.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-17.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-16",
-    "run_started_at": "2026-12-16T04:46:15+09:00",
+    "report_date": "2026-12-17",
+    "run_started_at": "2026-12-17T04:46:14+09:00",
     "freshness": "current",
-    "status_note": "Meaningful competitor movement is present in the latest monitor run.",
-    "sparse_explanation": "",
+    "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
+    "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "Closest current peer watch item: Shippeo Shippeo homepage added stronger platform / control tower language",
-      "Across peers, AI, automation, and data quality / connectivity remain the dominant narrative cluster."
+      "No peer moved far enough to change the current competitive picture this run.",
+      "Across peers, AI, automation, and data quality / connectivity remain the dominant narrative cluster.",
+      "Latest lower-signal item came from Shippeo: Shippeo homepage added stronger platform / control tower language"
     ],
-    "change_label": "Watch-level movement detected",
-    "change_detail": "Shippeo is the closest thing to a live watch item in the current run.",
+    "change_label": "Baseline unchanged",
+    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 1 day ago.",
     "targets_fetched": 28,
     "target_count": 28,
     "important_count": 0,
-    "watch_count": 2,
-    "last_signal_label": "Today",
+    "watch_count": 0,
+    "last_signal_label": "1 day ago",
     "company_summaries": [
       {
         "company": "Project44",
@@ -326,34 +329,7 @@
       }
     ],
     "important_changes": [],
-    "watch_items": [
-      {
-        "company": "Shippeo",
-        "importance": "watch",
-        "summary": "Shippeo homepage added stronger platform / control tower language",
-        "signal_type": "website_change",
-        "page_slug": "homepage",
-        "source_title": "Shippeo homepage added stronger platform / control tower language -> signals a broader platform / control tower story",
-        "source_url": "https://www.shippeo.com/",
-        "evidence": [
-          "Ecosystem",
-          "Carriers"
-        ]
-      },
-      {
-        "company": "Shippeo",
-        "importance": "watch",
-        "summary": "Shippeo platform page added stronger platform / control tower language",
-        "signal_type": "website_change",
-        "page_slug": "platform",
-        "source_title": "Shippeo platform page added stronger platform / control tower language -> signals a broader platform / control tower story",
-        "source_url": "https://www.shippeo.com/solutions/ecmr",
-        "evidence": [
-          "Ecosystem",
-          "Carriers"
-        ]
-      }
-    ],
+    "watch_items": [],
     "recent_signal_history": [
       {
         "detected_date": "2026-12-16",
@@ -405,14 +381,14 @@
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261216T044615+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-16.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261217T044614+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-17.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W51",
-    "week_end_date": "2026-12-16",
+    "week_end_date": "2026-12-17",
     "freshness": "current",
     "status_note": "Shippeo is signaling scope expansion around end to end orchestration.",
     "sparse_explanation": "",
@@ -434,8 +410,7 @@
       "Broader platform narratives are strengthening; this makes it more important to decide where to counter-position and where to widen workflow ownership."
     ],
     "open_questions": [
-      "Decide explicitly where we wants to widen workflow ownership versus where it should partner or counter-position against broader platform narratives.",
-      "Review the thesis register and confirm whether any newly active thesis should change current positioning, roadmap framing, or founder messaging."
+      "Decide explicitly where we wants to widen workflow ownership versus where it should partner or counter-position against broader platform narratives."
     ],
     "coverage_confidence": "Observed 6/17 watch sources this week. Reference coverage is 0/2. Confidence is reduced by coverage gaps: Watch coverage gap for Freightos freightos_baltic_index: no seeded offline snapshot yet Watch coverage gap for New York Fed gscpi: no seeded offline snapshot yet",
     "coverage_summary": "Observed 6/17 watch sources this week. 11 live watch gaps remain.",
@@ -481,7 +456,7 @@
     "recent_history": [
       {
         "week_label": "2026-W51",
-        "week_end_date": "2026-12-16",
+        "week_end_date": "2026-12-17",
         "takeaway": "Shippeo is signaling scope expansion around end to end orchestration.",
         "signal_count": "2",
         "active_thesis_count": "1",
