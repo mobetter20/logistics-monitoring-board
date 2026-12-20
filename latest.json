@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-19T19:48:25+00:00",
-  "requested_date": "2026-12-20",
+  "built_at": "2026-12-20T19:55:55+00:00",
+  "requested_date": "2026-12-21",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-20",
+    "requested_date": "2026-12-21",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Real-Time Maritime Intelligence in Modern Supply Chains.",
+      "Lead daily item: Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist.",
       "Competitor watch: Baseline unchanged.",
-      "Weekly strategy: Signal set changed."
+      "Weekly strategy: Low-change week."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-20",
+        "report_label": "2026-12-21",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,21 +36,21 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-20",
+        "report_label": "2026-12-21",
         "freshness": "current",
         "change_label": "Baseline unchanged",
         "summary": "No peer moved far enough to change the current competitive picture this run.",
-        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 1 day ago.",
+        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 2 days ago.",
         "href": "competitor-watch.html"
       },
       {
         "title": "Weekly Strategy Brief",
         "cadence": "Weekly",
-        "report_label": "2026-W51",
+        "report_label": "2026-W52",
         "freshness": "current",
-        "change_label": "Signal set changed",
-        "summary": "Shippeo is signaling scope expansion around end to end orchestration.",
-        "supporting_note": "The underlying strategic signal set differs from the prior weekly run.",
+        "change_label": "Low-change week",
+        "summary": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
+        "supporting_note": "The strategic layer is current, but nothing crossed the important threshold in this weekly run.",
         "href": "strategy-brief.html"
       }
     ],
@@ -64,50 +64,52 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-20",
-    "last_updated": "2026-12-20 04:46",
+    "report_date": "2026-12-21",
+    "last_updated": "2026-12-21 04:48",
     "freshness": "current",
-    "status_note": "Market watch is led by Real-Time Maritime Intelligence in Modern Supply Chains.",
+    "status_note": "Market watch is led by Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Real-Time Maritime Intelligence in Modern Supply Chains.",
+      "Lead market story: Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-20",
+      "report_date": "2026-12-21",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Real-Time Maritime Intelligence in Modern Supply Chains; Connected gate and yard operations; From Doraleh to Modjo: how a container reaches Addis Ababa",
+      "headline": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist; Northern Sea Route container traffic grows but Asia-Europe trade remains limited; Why truckload capacity didn’t recover in 2026",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Real-Time Maritime Intelligence in Modern Supply Chains",
+    "headline": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
     "key_news_radar": [
       {
-        "title": "Real-Time Maritime Intelligence in Modern Supply Chains",
-        "summary": "A shipment can look on schedule in a planning system while the vessel carrying it tells a different story.",
+        "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+        "summary": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade.",
         "source": "S - News via Shippers Association on Inoreader",
-        "timestamp": "2026-12-19T09:56:44+00:00",
+        "timestamp": "2026-12-20T13:41:14+00:00",
         "confidence": "medium",
-        "link": "https://www.globaltrademag.com/real-time-maritime-intelligence-in-modern-supply-chains/",
+        "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
         "label": "Operational",
         "question_signal": "",
         "source_id": "s_news_via_shippers_association_on_inoreader",
         "paywalled": false,
-        "confirmed_by": []
+        "confirmed_by": [
+          "freightwaves_news"
+        ]
       },
       {
-        "title": "From Doraleh to Modjo: how a container reaches Addis Ababa",
-        "summary": "Ethiopia sends almost all of its sea trade through one neighbour.",
+        "title": "Northern Sea Route container traffic grows but Asia-Europe trade remains limited",
+        "summary": "Container shipping activity along the Northern Sea Route (NSR) expanded in 2026, although commercial operations between the Far East and Northern Europe remained limited in scale a",
         "source": "S - News via Shippers Association on Inoreader",
-        "timestamp": "2026-12-19T03:09:51+00:00",
+        "timestamp": "2026-12-20T16:08:29+00:00",
         "confidence": "medium",
-        "link": "https://container-news.com/from-doraleh-to-modjo-how-a-container-reaches-addis-ababa/",
+        "link": "https://container-news.com/northern-sea-route-container-traffic-grows-but-asia-europe-trade-remains-limited/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "s_news_via_shippers_association_on_inoreader",
@@ -117,48 +119,52 @@
         ]
       },
       {
-        "title": "Connected gate and yard operations",
-        "summary": "With THE XGATE, Camco introduces the most significant transformation in gate automation since its first implementations at APMT Rotterdam more than 20 years ago.",
-        "source": "WorldCargo News",
-        "timestamp": "2026-12-18T22:31:05+00:00",
-        "confidence": "high",
-        "link": "https://www.worldcargonews.com/news/2026/12/connected-gate-and-yard-operations/",
+        "title": "Why truckload capacity didn’t recover in 2026",
+        "summary": "Chart of the Week: SONAR Accepted Volume Index, SONAR Tender Volume Index - USA SONAR: ASTVI.USA, STVI.USA Accepted tender volumes are flat compared with last year, while total ten",
+        "source": "S - News via Shippers Association on Inoreader",
+        "timestamp": "2026-12-20T02:29:09+00:00",
+        "confidence": "medium",
+        "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "worldcargo_news",
+        "source_id": "s_news_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": [
+          "freightwaves_news"
+        ]
+      },
+      {
+        "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+        "summary": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+        "source": "Shipping",
+        "timestamp": "2026-12-20T05:00:11+00:00",
+        "confidence": "medium",
+        "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "shipping",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "Changes in EPA ‘27 going through with earlier proposals",
-        "summary": "The final rule on the regulation of nitrogen oxide (NoX) emissions known as EPA ’27 has adopted all the proposed major changes first rolled out in the summer.",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-18T23:41:02+00:00",
+        "title": "How camera technology transforms bulk handling operations",
+        "summary": "Bulk handlers are increasingly being fitted with advanced camera systems.",
+        "source": "WorldCargo News",
+        "timestamp": "2026-12-20T07:33:04+00:00",
         "confidence": "high",
-        "link": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
-        "label": "Operational",
+        "link": "https://www.worldcargonews.com/bulk/2026/12/how-camera-technology-transforms-bulk-handling-operations/",
+        "label": "Watch",
         "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": [
-          "s_news_via_shippers_association_on_inoreader"
-        ]
-      },
-      {
-        "title": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing",
-        "summary": "Image for representation purposes only Three merchant ships were struck by drones in the Black Sea near Romania on December 18, 2026, and a search is still on for the missing capta",
-        "source": "Marine Insight",
-        "timestamp": "2026-12-19T09:12:49+00:00",
-        "confidence": "medium",
-        "link": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/?utm_source=rss&utm_medium=rss&utm_campaign=black-sea-drones-three-ships-romania-sulina",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "marine_insight",
+        "source_id": "worldcargo_news",
         "paywalled": false,
         "confirmed_by": []
       }
     ],
     "hot_topics": [
+      {
+        "title": "",
+        "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
+      },
       {
         "title": "",
         "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
@@ -174,20 +180,32 @@
     ],
     "business_angles": [
       {
+        "title": "`Hormuz / Middle East disruption` is still present across high-trust, trade-press coverage, but below recent baseline. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
+        "summary": ""
+      },
+      {
         "title": "`Inland / intermodal spillover` is still present across high-trust, trade-press coverage, but below recent baseline. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
-        "title": "`Fuel / energy pressure` is still present across high-trust, trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "title": "`Fuel / energy pressure` is still present across trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
         "summary": ""
       },
       {
-        "title": "`Port / capacity moves` is still present across high-trust, trade-press coverage, but below recent baseline. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
+        "title": "Disruption language is no longer limited to ocean lanes; inland and intermodal knock-on effects are now part of the story.",
         "summary": ""
       }
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-21",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist; Northern Sea Route container traffic grows but Asia-Europe trade remains limited; Why truckload capacity didn’t recover in 2026",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-20",
         "write_now": "Maybe",
@@ -235,33 +253,25 @@
         "worth_attention_today": "5",
         "headline": "Global Trade Hits Record High as Shipping Networks Face Pressure; Largest Peninsula In The World and Why The Arabian Peninsula Is Important For Shipping; Global air cargo capacity to outpace demand in 2027",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-14",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth; Warehousing prices hit COVID-era highs as capacity shrinks; Luis Ayala Terminal embraces N4 4.0",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 106,
-      "high_trust": 30,
-      "trade_press": 76,
+      "total_items": 51,
+      "high_trust": 7,
+      "trade_press": 44,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-20.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-20.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-20.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-21.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-21.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-21.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-20",
-    "run_started_at": "2026-12-20T04:46:06+09:00",
+    "report_date": "2026-12-21",
+    "run_started_at": "2026-12-21T04:48:58+09:00",
     "freshness": "current",
     "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
     "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
@@ -272,12 +282,12 @@
       "Latest lower-signal item came from Project44: Project44 homepage added stronger visibility, AI and automation, platform / control tower, and analytics and decision intelligence language and introduced analytics messaging"
     ],
     "change_label": "Baseline unchanged",
-    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 1 day ago.",
+    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 2 days ago.",
     "targets_fetched": 28,
     "target_count": 28,
     "important_count": 0,
     "watch_count": 0,
-    "last_signal_label": "1 day ago",
+    "last_signal_label": "2 days ago",
     "company_summaries": [
       {
         "company": "Project44",
@@ -350,6 +360,14 @@
         "source_url": "https://www.shippeo.com/solutions/ecmr"
       },
       {
+        "detected_date": "2026-12-15",
+        "company": "Project44",
+        "importance": "watch",
+        "signal_type": "status change",
+        "summary": "Project44 status page returned to all systems operational.",
+        "source_url": "https://status.project44.com/api/v2/summary.json"
+      },
+      {
         "detected_date": "2026-12-14",
         "company": "Project44",
         "importance": "important",
@@ -364,54 +382,41 @@
         "signal_type": "press announcement",
         "summary": "GoComet press releases announced \"The AI-Native Control Platform for Global Supply Chains. We map your exact process and run it end to end. Live in weeks.",
         "source_url": "https://www.gocomet.com/"
-      },
-      {
-        "detected_date": "2026-12-13",
-        "company": "GoComet",
-        "importance": "watch",
-        "signal_type": "website change",
-        "summary": "GoComet homepage added stronger AI and automation and platform / control tower language",
-        "source_url": "https://www.gocomet.com/"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261220T044606+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-20.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261221T044858+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-21.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
-    "week_label": "2026-W51",
-    "week_end_date": "2026-12-20",
+    "week_label": "2026-W52",
+    "week_end_date": "2026-12-21",
     "freshness": "current",
-    "status_note": "Shippeo is signaling scope expansion around end to end orchestration.",
+    "status_note": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
-      "Shippeo is signaling scope expansion around end to end orchestration.",
-      "Current working thesis: Vendors are broadening the workflow scope they claim to own.",
-      "Broader platform narratives are strengthening; this makes it more important to decide where to counter-position and where to widen workflow ownership."
+      "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
+      "Continue accumulating weekly history so the system can separate stable market posture from real directional change."
     ],
-    "change_label": "Signal set changed",
-    "change_detail": "The underlying strategic signal set differs from the prior weekly run.",
+    "change_label": "Low-change week",
+    "change_detail": "The strategic layer is current, but nothing crossed the important threshold in this weekly run.",
     "executive_takeaways": [
-      "Shippeo is signaling scope expansion around end to end orchestration.",
-      "Project44 is signaling AI positioning around end to end orchestration."
+      "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn."
     ],
     "strategic_movements": [
-      "Shippeo (direct competitor) is pushing scope expansion around end to end orchestration with the claimed outcome of greater control.",
-      "Project44 (direct competitor) is pushing AI positioning around end to end orchestration with the claimed outcome of faster decisions."
+      "No competitor, adjacent-platform, analyst, or macro signal crossed the current importance threshold this week."
     ],
     "team_implications": [
-      "Broader platform narratives are strengthening; this makes it more important to decide where to counter-position and where to widen workflow ownership.",
-      "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
+      "Continue accumulating weekly history so the system can separate stable market posture from real directional change."
     ],
     "open_questions": [
-      "Does our AI and decision-support story read as specific, credible, and tied to real operator workflows rather than generic automation language?",
-      "Decide explicitly where we wants to widen workflow ownership versus where it should partner or counter-position against broader platform narratives."
+      "Keep the source registry tight and review whether any external source deserves a higher or lower priority after the next 2-3 weekly runs."
     ],
     "coverage_confidence": "Observed 6/17 watch sources this week. Reference coverage is 0/2. Confidence is reduced by coverage gaps: Watch coverage gap for Freightos freightos_baltic_index: no seeded offline snapshot yet Watch coverage gap for New York Fed gscpi: no seeded offline snapshot yet",
-    "coverage_summary": "Observed 6/17 watch sources this week. 11 live watch gaps remain.",
+    "coverage_summary": "Observed 6/17 watch sources this week. 11 live watch gaps remain. Nothing meaningful crossed the current strategic threshold.",
     "watch_gap_notes": [
       "Freightos baltic index is not seeded yet, so live watch coverage is incomplete this week.",
       "New York Fed gscpi is not seeded yet, so live watch coverage is incomplete this week.",
@@ -431,41 +436,20 @@
     "watch_source_total": 17,
     "reference_source_observed": 0,
     "reference_source_total": 2,
-    "important_signal_count": 3,
-    "active_theses": [
-      "Vendors are broadening the workflow scope they claim to own."
-    ],
-    "top_signals": [
-      {
-        "entity_name": "Shippeo",
-        "source_title": "Shippeo homepage added stronger platform / control tower language -> signals a broader platform / control tower story",
-        "source_layer": "direct competitor",
-        "strategic_move": "Scope expansion",
-        "workflow_scope": "end to end orchestration",
-        "claimed_outcome": "greater control",
-        "importance_tier": "important",
-        "confidence": "high",
-        "evidence_excerpt": "Shippeo homepage added stronger platform / control tower language -> signals a broader platform / control tower story Ecosystem",
-        "team_implication": "Broader platform narratives are strengthening; this makes it more important to decide where to counter-position and where to widen workflow ownership.",
-        "emerging_motif": "unknown",
-        "source_url": "https://www.shippeo.com/"
-      },
-      {
-        "entity_name": "Project44",
-        "source_title": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, and analytics and decision intelligence language and introduced analytics messaging -> suggests a shift from visibility toward AI-led execution and decision support",
-        "source_layer": "direct competitor",
-        "strategic_move": "AI positioning",
-        "workflow_scope": "end to end orchestration",
-        "claimed_outcome": "faster decisions",
-        "importance_tier": "important",
-        "confidence": "high",
-        "evidence_excerpt": "Project44 homepage added stronger visibility, AI and automation, platform / control tower, and analytics and decision intelligence language and introduced analytics messaging -> suggests a shift from visibility...",
-        "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
-        "emerging_motif": "unknown",
-        "source_url": "https://www.project44.com/"
-      }
-    ],
+    "important_signal_count": 0,
+    "active_theses": [],
+    "top_signals": [],
     "recent_history": [
+      {
+        "week_label": "2026-W52",
+        "week_end_date": "2026-12-21",
+        "takeaway": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
+        "signal_count": "0",
+        "active_thesis_count": "0",
+        "signal_signature": "",
+        "observed_source_count": "6",
+        "total_source_count": "17"
+      },
       {
         "week_label": "2026-W51",
         "week_end_date": "2026-12-20",
@@ -495,21 +479,11 @@
         "signal_signature": "Project44|direct_competitor|workflow_expansion|c469815bcd2e26818cf231ffb31ee96e672edf1f || Shippeo|direct_competitor|partnership|25aa943e933b28ea810956b1973b3aff70af094c || Project44|direct_competitor|workflow_expansion|2d428eeb7e07f72d84d913ccb552e6fb36443256 || Project44|direct_competitor|workflow_expansion|f6fd6ce55d770965130824d941478bca9685b008 || Project44|direct_competitor|status_change|0bdd376d6cb39ad3e88303ea6049a1ae3bcc8765",
         "observed_source_count": "6",
         "total_source_count": "17"
-      },
-      {
-        "week_label": "2026-W48",
-        "week_end_date": "2026-11-29",
-        "takeaway": "Transporeon is signaling AI positioning around unknown.",
-        "signal_count": "2",
-        "active_thesis_count": "0",
-        "signal_signature": "Transporeon|direct_competitor|ai_positioning|465858f3f2dbfba3df79749aeef9bf3ab8491374 || Transporeon|direct_competitor|status_change|80a08bc78590777cfd946448913364d3a2372299",
-        "observed_source_count": "6",
-        "total_source_count": "17"
       }
     ],
     "source_artifacts": [
-      "strategic_intelligence/output/weekly-snapshot-2026-W51.json",
-      "strategic_intelligence/output/weekly-memo-2026-W51.md"
+      "strategic_intelligence/output/weekly-snapshot-2026-W52.json",
+      "strategic_intelligence/output/weekly-memo-2026-W52.md"
     ],
     "warnings": [
       "Watch coverage gap for Freightos freightos_baltic_index: no seeded offline snapshot yet",
