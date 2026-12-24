@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-23T19:48:39+00:00",
-  "requested_date": "2026-12-24",
+  "built_at": "2026-12-24T19:48:39+00:00",
+  "requested_date": "2026-12-25",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,10 +15,10 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-24",
+    "requested_date": "2026-12-25",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Major ports surpass 915.17 MT cargo milestone with 7.06% growth; overall port capacity reaches 2,818 MT.",
+      "Lead daily item: Geopolitical uncertainty and the resilience of container shipping stocks.",
       "Competitor watch: Baseline unchanged.",
       "Weekly strategy: Low-change week."
     ],
@@ -26,7 +26,7 @@
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-24",
+        "report_label": "2026-12-25",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-24",
+        "report_label": "2026-12-25",
         "freshness": "current",
         "change_label": "Baseline unchanged",
         "summary": "No peer moved far enough to change the current competitive picture this run.",
-        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 2 days ago.",
+        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 3 days ago.",
         "href": "competitor-watch.html"
       },
       {
@@ -64,105 +64,102 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-24",
-    "last_updated": "2026-12-24 04:46",
+    "report_date": "2026-12-25",
+    "last_updated": "2026-12-25 04:46",
     "freshness": "current",
-    "status_note": "Market watch is led by Major ports surpass 915.17 MT cargo milestone with 7.06% growth; overall port capacity reaches 2,818 MT.",
+    "status_note": "Market watch is led by Geopolitical uncertainty and the resilience of container shipping stocks.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Major ports surpass 915.17 MT cargo milestone with 7.06% growth; overall port capacity reaches 2,818 MT.",
+      "Lead market story: Geopolitical uncertainty and the resilience of container shipping stocks.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-24",
+      "report_date": "2026-12-25",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "India to add 100 container scanners at major ports under ₹1,000 crore modernisation plan; Container rates could fall 25% in 2027; Major ports surpass 915.17 MT cargo milestone with 7.06% growth; overall port capacity reaches 2,818 MT",
+      "headline": "Geopolitical uncertainty and the resilience of container shipping stocks; Why LTL Freight Rates Are Becoming Harder to Predict; Maersk’s Qilin service: The challenge of maintaining premium connectivity",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Major ports surpass 915.17 MT cargo milestone with 7.06% growth; overall port capacity reaches 2,818 MT",
+    "headline": "Geopolitical uncertainty and the resilience of container shipping stocks",
     "key_news_radar": [
       {
-        "title": "Major ports surpass 915.17 MT cargo milestone with 7.06% growth; overall port capacity reaches 2,818 MT",
-        "summary": "NEW DELHI : Union Minister of Ports and Shipping Shri Sarbananda Sonowal informed in the Rajya Sabha that, the period from January to December 2026 saw significant progress across",
-        "source": "India Shipping News",
-        "timestamp": "2026-12-23T04:13:42+00:00",
-        "confidence": "high",
-        "link": "https://indiashippingnews.com/ports/major-ports-surpass-915-17-mt-cargo-milestone-with-7-06-growth-overall-port-capacity-reaches-2818-mt/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "india_shipping_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
-        "summary": "Romania’s president said Russia was “without a doubt” behind recent drone strikes on three merchant ships in or near Romanian waters that threaten wider effects on the global suppl",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-22T18:30:28+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "India to add 100 container scanners at major ports under ₹1,000 crore modernisation plan",
-        "summary": "NEW DELHI : The Government of India is planning a major expansion of container scanning infrastructure at the country’s major ports, with a proposed investment of approximately ₹1,",
-        "source": "India Shipping News",
-        "timestamp": "2026-12-23T04:12:07+00:00",
-        "confidence": "high",
-        "link": "https://indiashippingnews.com/export-import/india-to-add-100-container-scanners-at-major-ports-under-%e2%82%b91000-crore-modernisation-plan/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "india_shipping_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Hub Group stock sinks 20% as auditor EY exits amid accounting turmoil",
-        "summary": "Hub Group was notified last week that accounting firm Ernst & Young (EY) will not stand for reappointment as the company’s independent auditor of its 2026 financial statements, acc",
-        "source": "FreightWaves — News Section (longer history)",
-        "timestamp": "2026-12-23T15:25:00+00:00",
-        "confidence": "high",
-        "link": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "freightwaves_news",
-        "paywalled": false,
-        "confirmed_by": [
-          "s_news_via_shippers_association_on_inoreader"
-        ]
-      },
-      {
-        "title": "Container rates could fall 25% in 2027",
-        "summary": "Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower",
+        "title": "Geopolitical uncertainty and the resilience of container shipping stocks",
+        "summary": "Geopolitical uncertainty dominated the container shipping industry in 2026.",
         "source": "Monitoring Feeds via Shippers Association on Inoreader",
-        "timestamp": "2026-12-23T18:05:39+00:00",
+        "timestamp": "2026-12-24T07:15:04+00:00",
         "confidence": "high",
-        "link": "https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027",
+        "link": "https://container-news.com/geopolitical-uncertainty-and-the-resilience-of-container-shipping-stocks/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
         "paywalled": false,
         "confirmed_by": [
-          "s_news_via_shippers_association_on_inoreader",
-          "dcvelocity"
+          "container_news"
         ]
+      },
+      {
+        "title": "Christmas on a clock: When festive cargo misses its flight",
+        "summary": "Picture a Christmas table in London.",
+        "source": "The STAT Trade Times",
+        "timestamp": "2026-12-24T16:56:52+00:00",
+        "confidence": "medium",
+        "link": "https://www.stattimes.com/air-cargo/christmas-on-a-clock-when-festive-cargo-misses-its-flight-12945633",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "stattimes",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Maersk’s Qilin service: The challenge of maintaining premium connectivity",
+        "summary": "Less than five months after its scheduled launch, Maersk’s Qilin service between China and Australia is facing another temporary network adjustment.",
+        "source": "Container News",
+        "timestamp": "2026-12-24T13:00:23+00:00",
+        "confidence": "high",
+        "link": "https://container-news.com/maersks-qilin-service-the-challenge-of-maintaining-premium-connectivity/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "container_news",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "LNG Tanker Catches Fire as Middle East Shipping Attacks Intensify",
+        "summary": "Commercial shipping across the Middle East is facing another wave of security threats, with seven vessels reportedly attacked since Sunday.",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-12-24T09:55:01+00:00",
+        "confidence": "high",
+        "link": "https://www.globaltrademag.com/lng-tanker-catches-fire-as-middle-east-shipping-attacks-intensify/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "India expands export footprint across global markets, strengthening trade diversification",
+        "summary": "NEW DELHI : The year 2026 marked a significant phase in India’s global trade engagement, with the signing and operationalisation of major trade agreements, including the India-Euro",
+        "source": "India Shipping News",
+        "timestamp": "2026-12-24T04:08:38+00:00",
+        "confidence": "high",
+        "link": "https://indiashippingnews.com/export-import/india-expands-export-footprint-across-global-markets-strengthening-trade-diversification/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "india_shipping_news",
+        "paywalled": false,
+        "confirmed_by": []
       }
     ],
     "hot_topics": [
       {
         "title": "",
-        "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
       },
       {
         "title": "",
@@ -170,24 +167,24 @@
       },
       {
         "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
+        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
       },
       {
         "title": "",
-        "summary": "The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight."
+        "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
       }
     ],
     "business_angles": [
       {
-        "title": "`Port / capacity moves` is running above its recent baseline across high-trust, trade-press coverage. Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed.",
-        "summary": ""
-      },
-      {
-        "title": "`Hormuz / Middle East disruption` is running above its recent baseline across high-trust, trade-press coverage. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
-        "summary": ""
-      },
-      {
         "title": "`Fuel / energy pressure` is running above its recent baseline across high-trust, trade-press coverage. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "summary": ""
+      },
+      {
+        "title": "`Hormuz / Middle East disruption` is still present across high-trust, trade-press coverage, but below recent baseline. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
+        "summary": ""
+      },
+      {
+        "title": "`Inland / intermodal spillover` is still present across high-trust, trade-press coverage, but below recent baseline. The story is moving inland, which makes it more relevant for shipper conversations beyond ocean freight.",
         "summary": ""
       },
       {
@@ -197,6 +194,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-25",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Geopolitical uncertainty and the resilience of container shipping stocks; Why LTL Freight Rates Are Becoming Harder to Predict; Maersk’s Qilin service: The challenge of maintaining premium connectivity",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-24",
         "write_now": "Maybe",
@@ -244,33 +249,25 @@
         "worth_attention_today": "5",
         "headline": "Dry Bulk and Container Freight: Is the Recovery Sustainable?; The EU has agreed its Military Mobility Regulation. What does that mean for freight?; Los Angeles on track for a new record",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-18",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "2027 Could Be a Year of Reckoning for Global Supply Chains; Record October puts container trade on track for 200m TEU; India-EU sign historic landmark FTA, opening new markets for trade worth nearly €180 Billion annually",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 299,
-      "high_trust": 85,
-      "trade_press": 214,
+      "total_items": 173,
+      "high_trust": 59,
+      "trade_press": 114,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-24.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-24.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-24.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-25.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-25.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-25.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-24",
-    "run_started_at": "2026-12-24T04:46:12+09:00",
+    "report_date": "2026-12-25",
+    "run_started_at": "2026-12-25T04:46:10+09:00",
     "freshness": "current",
     "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
     "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
@@ -281,12 +278,12 @@
       "Latest lower-signal item came from Project44: Project44 status page shows active incident activity: Rating Services Timeout Errors (minor)."
     ],
     "change_label": "Baseline unchanged",
-    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 2 days ago.",
+    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 3 days ago.",
     "targets_fetched": 28,
     "target_count": 28,
     "important_count": 0,
     "watch_count": 0,
-    "last_signal_label": "2 days ago",
+    "last_signal_label": "3 days ago",
     "company_summaries": [
       {
         "company": "Project44",
@@ -384,14 +381,14 @@
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261224T044612+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-24.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261225T044610+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-25.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W52",
-    "week_end_date": "2026-12-24",
+    "week_end_date": "2026-12-25",
     "freshness": "current",
     "status_note": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
     "sparse_explanation": "",
@@ -441,7 +438,7 @@
     "recent_history": [
       {
         "week_label": "2026-W52",
-        "week_end_date": "2026-12-24",
+        "week_end_date": "2026-12-25",
         "takeaway": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
         "signal_count": "0",
         "active_thesis_count": "0",
