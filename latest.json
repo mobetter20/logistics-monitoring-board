@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-24T19:48:39+00:00",
-  "requested_date": "2026-12-25",
+  "built_at": "2026-12-25T19:48:12+00:00",
+  "requested_date": "2026-12-26",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,10 +15,10 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-25",
+    "requested_date": "2026-12-26",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Geopolitical uncertainty and the resilience of container shipping stocks.",
+      "Lead daily item: Shore Power Summit 2026 report: Plugging in is the real test.",
       "Competitor watch: Baseline unchanged.",
       "Weekly strategy: Low-change week."
     ],
@@ -26,7 +26,7 @@
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-25",
+        "report_label": "2026-12-26",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-25",
+        "report_label": "2026-12-26",
         "freshness": "current",
         "change_label": "Baseline unchanged",
         "summary": "No peer moved far enough to change the current competitive picture this run.",
-        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 3 days ago.",
+        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 4 days ago.",
         "href": "competitor-watch.html"
       },
       {
@@ -64,65 +64,50 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-25",
-    "last_updated": "2026-12-25 04:46",
+    "report_date": "2026-12-26",
+    "last_updated": "2026-12-26 04:46",
     "freshness": "current",
-    "status_note": "Market watch is led by Geopolitical uncertainty and the resilience of container shipping stocks.",
+    "status_note": "Market watch is led by Shore Power Summit 2026 report: Plugging in is the real test.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Geopolitical uncertainty and the resilience of container shipping stocks.",
+      "Lead market story: Shore Power Summit 2026 report: Plugging in is the real test.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-25",
+      "report_date": "2026-12-26",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "Geopolitical uncertainty and the resilience of container shipping stocks; Why LTL Freight Rates Are Becoming Harder to Predict; Maersk’s Qilin service: The challenge of maintaining premium connectivity",
+      "headline": "MSC warns of unauthorized cargo release risks in Ghana; Shore Power Summit 2026 report: Plugging in is the real test; MSC warns of unauthorized cargo release risks in Ghana",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Geopolitical uncertainty and the resilience of container shipping stocks",
+    "headline": "Shore Power Summit 2026 report: Plugging in is the real test",
     "key_news_radar": [
       {
-        "title": "Geopolitical uncertainty and the resilience of container shipping stocks",
-        "summary": "Geopolitical uncertainty dominated the container shipping industry in 2026.",
-        "source": "Monitoring Feeds via Shippers Association on Inoreader",
-        "timestamp": "2026-12-24T07:15:04+00:00",
+        "title": "Shore Power Summit 2026 report: Plugging in is the real test",
+        "summary": "As shore power installations gain pace across Europe’s ports, the focus is shifting towards how to operate them reliably and make the economics work.",
+        "source": "WorldCargo News",
+        "timestamp": "2026-12-25T09:24:27+00:00",
         "confidence": "high",
-        "link": "https://container-news.com/geopolitical-uncertainty-and-the-resilience-of-container-shipping-stocks/",
+        "link": "https://www.worldcargonews.com/shore-power/2026/12/shore-power-summit-2026-report-plugging-in-is-the-real-test/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
-        "paywalled": false,
-        "confirmed_by": [
-          "container_news"
-        ]
-      },
-      {
-        "title": "Christmas on a clock: When festive cargo misses its flight",
-        "summary": "Picture a Christmas table in London.",
-        "source": "The STAT Trade Times",
-        "timestamp": "2026-12-24T16:56:52+00:00",
-        "confidence": "medium",
-        "link": "https://www.stattimes.com/air-cargo/christmas-on-a-clock-when-festive-cargo-misses-its-flight-12945633",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "stattimes",
+        "source_id": "worldcargo_news",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "Maersk’s Qilin service: The challenge of maintaining premium connectivity",
-        "summary": "Less than five months after its scheduled launch, Maersk’s Qilin service between China and Australia is facing another temporary network adjustment.",
+        "title": "Maersk revises Rhine low water surcharges amid renewed barge transport concerns",
+        "summary": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations",
         "source": "Container News",
-        "timestamp": "2026-12-24T13:00:23+00:00",
+        "timestamp": "2026-12-25T09:15:28+00:00",
         "confidence": "high",
-        "link": "https://container-news.com/maersks-qilin-service-the-challenge-of-maintaining-premium-connectivity/",
+        "link": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/",
         "label": "Operational",
         "question_signal": "",
         "source_id": "container_news",
@@ -130,37 +115,48 @@
         "confirmed_by": []
       },
       {
-        "title": "LNG Tanker Catches Fire as Middle East Shipping Attacks Intensify",
-        "summary": "Commercial shipping across the Middle East is facing another wave of security threats, with seven vessels reportedly attacked since Sunday.",
-        "source": "Monitoring Feeds via Shippers Association on Inoreader",
-        "timestamp": "2026-12-24T09:55:01+00:00",
+        "title": "Kerala Allows More Bunkering Operators to Serve Its Minor Ports",
+        "summary": "The Keralam Maritime Board (KMB) has opened bunkering operations at the state’s non-major ports to more companies, inviting applications from eligible firms under a new regulatory",
+        "source": "India Seatrade News",
+        "timestamp": "2026-12-25T19:08:15+00:00",
         "confidence": "high",
-        "link": "https://www.globaltrademag.com/lng-tanker-catches-fire-as-middle-east-shipping-attacks-intensify/",
+        "link": "https://indiaseatradenews.com/kerala-allows-more-bunkering-operators-to-serve-its-minor-ports/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
+        "source_id": "india_seatrade_news",
         "paywalled": false,
         "confirmed_by": []
       },
       {
-        "title": "India expands export footprint across global markets, strengthening trade diversification",
-        "summary": "NEW DELHI : The year 2026 marked a significant phase in India’s global trade engagement, with the signing and operationalisation of major trade agreements, including the India-Euro",
-        "source": "India Shipping News",
-        "timestamp": "2026-12-24T04:08:38+00:00",
+        "title": "Maersk Reduces Emergency Surcharges from Indian Subcontinent to Latin America",
+        "summary": "Maersk will reduce its Emergency Contingency Surcharge (ECS) by US$500 per container on shipments from the Indian Subcontinent to the west coast of South America, the Caribbean and",
+        "source": "India Seatrade News",
+        "timestamp": "2026-12-25T19:05:12+00:00",
         "confidence": "high",
-        "link": "https://indiashippingnews.com/export-import/india-expands-export-footprint-across-global-markets-strengthening-trade-diversification/",
+        "link": "https://indiaseatradenews.com/maersk-reduces-emergency-surcharges-from-indian-subcontinent-to-latin-america/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "india_shipping_news",
+        "source_id": "india_seatrade_news",
         "paywalled": false,
         "confirmed_by": []
+      },
+      {
+        "title": "Taiwanese container carriers: Same market, different financial trajectories",
+        "summary": "Evergreen Marine, Yang Ming and Wan Hai Lines experienced markedly different stock market performances in 2026, despite operating within the same industry and trading on the Taiwan",
+        "source": "S - News via Shippers Association on Inoreader",
+        "timestamp": "2026-12-25T07:06:28+00:00",
+        "confidence": "medium",
+        "link": "https://container-news.com/taiwanese-container-carriers-same-market-different-financial-trajectories/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "s_news_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": [
+          "container_news"
+        ]
       }
     ],
     "hot_topics": [
-      {
-        "title": "",
-        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
-      },
       {
         "title": "",
         "summary": "Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk."
@@ -171,14 +167,14 @@
       },
       {
         "title": "",
+        "summary": "Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations."
+      },
+      {
+        "title": "",
         "summary": "Port and infrastructure developments are showing up alongside disruption coverage and can shape how stories are framed."
       }
     ],
     "business_angles": [
-      {
-        "title": "`Fuel / energy pressure` is running above its recent baseline across high-trust, trade-press coverage. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
-        "summary": ""
-      },
       {
         "title": "`Hormuz / Middle East disruption` is still present across high-trust, trade-press coverage, but below recent baseline. Regional disruption is broadening beyond the strait headline into carrier updates, energy flows, and network risk.",
         "summary": ""
@@ -188,12 +184,24 @@
         "summary": ""
       },
       {
+        "title": "`Fuel / energy pressure` is still present across high-trust, trade-press coverage, but below recent baseline. Fuel and energy language can turn operational disruption into procurement, pricing, and margin pressure conversations.",
+        "summary": ""
+      },
+      {
         "title": "Disruption language is no longer limited to ocean lanes; inland and intermodal knock-on effects are now part of the story.",
         "summary": ""
       }
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-26",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "MSC warns of unauthorized cargo release risks in Ghana; Shore Power Summit 2026 report: Plugging in is the real test; MSC warns of unauthorized cargo release risks in Ghana",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-25",
         "write_now": "Maybe",
@@ -241,33 +249,25 @@
         "worth_attention_today": "5",
         "headline": "Real-Time Maritime Intelligence in Modern Supply Chains; Connected gate and yard operations; From Doraleh to Modjo: how a container reaches Addis Ababa",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-19",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Dry Bulk and Container Freight: Is the Recovery Sustainable?; The EU has agreed its Military Mobility Regulation. What does that mean for freight?; Los Angeles on track for a new record",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
-      "total_items": 173,
-      "high_trust": 59,
-      "trade_press": 114,
+      "total_items": 70,
+      "high_trust": 26,
+      "trade_press": 44,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-25.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-25.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-25.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-26.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-26.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-26.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-25",
-    "run_started_at": "2026-12-25T04:46:10+09:00",
+    "report_date": "2026-12-26",
+    "run_started_at": "2026-12-26T04:46:07+09:00",
     "freshness": "current",
     "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
     "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
@@ -278,12 +278,12 @@
       "Latest lower-signal item came from Project44: Project44 status page shows active incident activity: Rating Services Timeout Errors (minor)."
     ],
     "change_label": "Baseline unchanged",
-    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 3 days ago.",
+    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 4 days ago.",
     "targets_fetched": 28,
     "target_count": 28,
     "important_count": 0,
     "watch_count": 0,
-    "last_signal_label": "3 days ago",
+    "last_signal_label": "4 days ago",
     "company_summaries": [
       {
         "company": "Project44",
@@ -381,14 +381,14 @@
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261225T044610+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-25.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261226T044607+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-26.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W52",
-    "week_end_date": "2026-12-25",
+    "week_end_date": "2026-12-26",
     "freshness": "current",
     "status_note": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
     "sparse_explanation": "",
@@ -438,7 +438,7 @@
     "recent_history": [
       {
         "week_label": "2026-W52",
-        "week_end_date": "2026-12-25",
+        "week_end_date": "2026-12-26",
         "takeaway": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
         "signal_count": "0",
         "active_thesis_count": "0",
