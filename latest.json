@@ -1,7 +1,7 @@
 {
   "schema_version": "internal-intelligence/snapshot/v1",
-  "built_at": "2026-12-25T19:48:12+00:00",
-  "requested_date": "2026-12-26",
+  "built_at": "2026-12-26T19:48:00+00:00",
+  "requested_date": "2026-12-27",
   "audience": "internal_team",
   "guardrails": {
     "editorial_included": false,
@@ -15,18 +15,18 @@
   },
   "overview": {
     "title": "Logistics Signals Board",
-    "requested_date": "2026-12-26",
+    "requested_date": "2026-12-27",
     "summary": "Live reference for daily logistics news, competitor monitoring, and weekly strategic context.",
     "latest_updates": [
-      "Lead daily item: Shore Power Summit 2026 report: Plugging in is the real test.",
-      "Competitor watch: Baseline unchanged.",
-      "Weekly strategy: Low-change week."
+      "Lead daily item: Five Maritime Events That Redefined Global Shipping in 2026.",
+      "Competitor watch: Important change detected.",
+      "Weekly strategy: Signal set changed."
     ],
     "report_cards": [
       {
         "title": "Daily Logistics Brief",
         "cadence": "Daily",
-        "report_label": "2026-12-26",
+        "report_label": "2026-12-27",
         "freshness": "current",
         "change_label": "Lead story changed",
         "summary": "Current market signals form a meaningful cluster, but not a single dominant story.",
@@ -36,11 +36,11 @@
       {
         "title": "Competitor Watch",
         "cadence": "Reference",
-        "report_label": "2026-12-26",
+        "report_label": "2026-12-27",
         "freshness": "current",
-        "change_label": "Baseline unchanged",
-        "summary": "No peer moved far enough to change the current competitive picture this run.",
-        "supporting_note": "No peer crossed the watch threshold this run; the last logged signal was 4 days ago.",
+        "change_label": "Important change detected",
+        "summary": "Newest meaningful competitor move: Project44 Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable.",
+        "supporting_note": "Project44 is driving the newest meaningful change in the peer set.",
         "href": "competitor-watch.html"
       },
       {
@@ -48,9 +48,9 @@
         "cadence": "Weekly",
         "report_label": "2026-W52",
         "freshness": "current",
-        "change_label": "Low-change week",
-        "summary": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
-        "supporting_note": "The strategic layer is current, but nothing crossed the important threshold in this weekly run.",
+        "change_label": "Signal set changed",
+        "summary": "Project44 is signaling AI positioning around procurement and tendering.",
+        "supporting_note": "The underlying strategic signal set differs from the prior weekly run.",
         "href": "strategy-brief.html"
       }
     ],
@@ -64,96 +64,98 @@
   },
   "market_watch": {
     "title": "Internal Logistics Signals Board",
-    "report_date": "2026-12-26",
-    "last_updated": "2026-12-26 04:46",
+    "report_date": "2026-12-27",
+    "last_updated": "2026-12-27 04:46",
     "freshness": "current",
-    "status_note": "Market watch is led by Shore Power Summit 2026 report: Plugging in is the real test.",
+    "status_note": "Market watch is led by Five Maritime Events That Redefined Global Shipping in 2026.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the fuller daily logistics and supply-chain news brief: radar items, topic clusters, recent history, and community questions.",
     "team_notes": [
       "Current market signals form a meaningful cluster, but not a single dominant story.",
-      "Lead market story: Shore Power Summit 2026 report: Plugging in is the real test.",
+      "Lead market story: Five Maritime Events That Redefined Global Shipping in 2026.",
       "7 of the last 7 daily briefs showed meaningful operational activity, so recent movement is not just a one-day blip."
     ],
     "change_label": "Lead story changed",
     "change_detail": "The lead item changed versus the prior brief.",
     "current_brief": {
-      "report_date": "2026-12-26",
+      "report_date": "2026-12-27",
       "write_now": "Maybe",
       "highest_confidence_operational_items": "6",
       "worth_attention_today": "5",
-      "headline": "MSC warns of unauthorized cargo release risks in Ghana; Shore Power Summit 2026 report: Plugging in is the real test; MSC warns of unauthorized cargo release risks in Ghana",
+      "headline": "Three Crises, One Supply Chain: The Importance of Early-Warning Intelligence; Five Maritime Events That Redefined Global Shipping in 2026; The thief who arrives with the right paperwork",
       "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
     },
     "active_recent_days": 7,
-    "headline": "Shore Power Summit 2026 report: Plugging in is the real test",
+    "headline": "Five Maritime Events That Redefined Global Shipping in 2026",
     "key_news_radar": [
       {
-        "title": "Shore Power Summit 2026 report: Plugging in is the real test",
-        "summary": "As shore power installations gain pace across Europe’s ports, the focus is shifting towards how to operate them reliably and make the economics work.",
-        "source": "WorldCargo News",
-        "timestamp": "2026-12-25T09:24:27+00:00",
+        "title": "Five Maritime Events That Redefined Global Shipping in 2026",
+        "summary": "The global maritime industry faced an extraordinary year in 2026 as geopolitical conflicts, regulatory uncertainty, sanctions enforcement and growing competition in the Arctic resh",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-12-26T08:09:00+00:00",
         "confidence": "high",
-        "link": "https://www.worldcargonews.com/shore-power/2026/12/shore-power-summit-2026-report-plugging-in-is-the-real-test/",
+        "link": "https://www.globaltrademag.com/five-maritime-events-that-redefined-global-shipping-in-2026/",
         "label": "Operational",
         "question_signal": "",
-        "source_id": "worldcargo_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Maersk revises Rhine low water surcharges amid renewed barge transport concerns",
-        "summary": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations",
-        "source": "Container News",
-        "timestamp": "2026-12-25T09:15:28+00:00",
-        "confidence": "high",
-        "link": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "container_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Kerala Allows More Bunkering Operators to Serve Its Minor Ports",
-        "summary": "The Keralam Maritime Board (KMB) has opened bunkering operations at the state’s non-major ports to more companies, inviting applications from eligible firms under a new regulatory",
-        "source": "India Seatrade News",
-        "timestamp": "2026-12-25T19:08:15+00:00",
-        "confidence": "high",
-        "link": "https://indiaseatradenews.com/kerala-allows-more-bunkering-operators-to-serve-its-minor-ports/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "india_seatrade_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Maersk Reduces Emergency Surcharges from Indian Subcontinent to Latin America",
-        "summary": "Maersk will reduce its Emergency Contingency Surcharge (ECS) by US$500 per container on shipments from the Indian Subcontinent to the west coast of South America, the Caribbean and",
-        "source": "India Seatrade News",
-        "timestamp": "2026-12-25T19:05:12+00:00",
-        "confidence": "high",
-        "link": "https://indiaseatradenews.com/maersk-reduces-emergency-surcharges-from-indian-subcontinent-to-latin-america/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "india_seatrade_news",
-        "paywalled": false,
-        "confirmed_by": []
-      },
-      {
-        "title": "Taiwanese container carriers: Same market, different financial trajectories",
-        "summary": "Evergreen Marine, Yang Ming and Wan Hai Lines experienced markedly different stock market performances in 2026, despite operating within the same industry and trading on the Taiwan",
-        "source": "S - News via Shippers Association on Inoreader",
-        "timestamp": "2026-12-25T07:06:28+00:00",
-        "confidence": "medium",
-        "link": "https://container-news.com/taiwanese-container-carriers-same-market-different-financial-trajectories/",
-        "label": "Operational",
-        "question_signal": "",
-        "source_id": "s_news_via_shippers_association_on_inoreader",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
         "paywalled": false,
         "confirmed_by": [
-          "container_news"
+          "s_news_via_shippers_association_on_inoreader"
         ]
+      },
+      {
+        "title": "Three Crises, One Supply Chain: The Importance of Early-Warning Intelligence",
+        "summary": "When Everything Hit at Once In the space of just two years, American supply chains have been struck by three major disruptions simultaneously: a labour action, a trade policy escal",
+        "source": "Monitoring Feeds via Shippers Association on Inoreader",
+        "timestamp": "2026-12-26T08:09:00+00:00",
+        "confidence": "high",
+        "link": "https://www.globaltrademag.com/three-crises-one-supply-chain-the-importance-of-early-warning-intelligence/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "monitoring_feeds_via_shippers_association_on_inoreader",
+        "paywalled": false,
+        "confirmed_by": [
+          "s_news_via_shippers_association_on_inoreader"
+        ]
+      },
+      {
+        "title": "Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers",
+        "summary": "Image for representation purpose only Iraq has taken a hit of more than $700 million from the recent string of drone attacks on oil tankers, an Iraqi government spokesperson said o",
+        "source": "Marine Insight",
+        "timestamp": "2026-12-26T08:15:22+00:00",
+        "confidence": "medium",
+        "link": "https://www.marineinsight.com/iraq-700-million-damage-tanker-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=iraq-700-million-damage-tanker-attacks",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "marine_insight",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "The thief who arrives with the right paperwork",
+        "summary": "The driver has the correct booking reference.",
+        "source": "The STAT Trade Times",
+        "timestamp": "2026-12-26T07:45:27+00:00",
+        "confidence": "medium",
+        "link": "https://www.stattimes.com/air-cargo/the-thief-who-arrives-with-the-right-paperwork-12950223",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "stattimes",
+        "paywalled": false,
+        "confirmed_by": []
+      },
+      {
+        "title": "Keralam Maritime Board opens minor ports to more bunkering operators",
+        "summary": "THIRUVANANTHAPURAM : The Keralam Maritime Board has opened up bunkering operations at the state’s minor ports to more companies, inviting applications from eligible firms under a n",
+        "source": "India Shipping News",
+        "timestamp": "2026-12-26T03:02:09+00:00",
+        "confidence": "high",
+        "link": "https://indiashippingnews.com/maritime/keralam-maritime-board-opens-minor-ports-to-more-bunkering-operators/",
+        "label": "Operational",
+        "question_signal": "",
+        "source_id": "india_shipping_news",
+        "paywalled": false,
+        "confirmed_by": []
       }
     ],
     "hot_topics": [
@@ -194,6 +196,14 @@
     ],
     "community_questions": [],
     "recent_history": [
+      {
+        "report_date": "2026-12-27",
+        "write_now": "Maybe",
+        "highest_confidence_operational_items": "6",
+        "worth_attention_today": "5",
+        "headline": "Three Crises, One Supply Chain: The Importance of Early-Warning Intelligence; Five Maritime Events That Redefined Global Shipping in 2026; The thief who arrives with the right paperwork",
+        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
+      },
       {
         "report_date": "2026-12-26",
         "write_now": "Maybe",
@@ -241,53 +251,44 @@
         "worth_attention_today": "5",
         "headline": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist; Northern Sea Route container traffic grows but Asia-Europe trade remains limited; Why truckload capacity didn’t recover in 2026",
         "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
-      },
-      {
-        "report_date": "2026-12-20",
-        "write_now": "Maybe",
-        "highest_confidence_operational_items": "6",
-        "worth_attention_today": "5",
-        "headline": "Real-Time Maritime Intelligence in Modern Supply Chains; Connected gate and yard operations; From Doraleh to Modjo: how a container reaches Addis Ababa",
-        "summary": "There is a meaningful operational cluster today, but the report still does not prove a single must-write story on its own."
       }
     ],
     "source_snapshot": {
       "total_items": 70,
-      "high_trust": 26,
-      "trade_press": 44,
+      "high_trust": 29,
+      "trade_press": 41,
       "community": 0
     },
     "source_artifacts": [
       "news_pipeline/output/site/public-dashboard.json",
-      "news_pipeline/output/reports/daily-brief-2026-12-26.md",
-      "news_pipeline/output/digests/daily-digest-2026-12-26.md",
-      "news_pipeline/output/trends/daily-trends-2026-12-26.json"
+      "news_pipeline/output/reports/daily-brief-2026-12-27.md",
+      "news_pipeline/output/digests/daily-digest-2026-12-27.md",
+      "news_pipeline/output/trends/daily-trends-2026-12-27.json"
     ],
     "warnings": []
   },
   "competitor_watch": {
-    "report_date": "2026-12-26",
-    "run_started_at": "2026-12-26T04:46:07+09:00",
+    "report_date": "2026-12-27",
+    "run_started_at": "2026-12-27T04:46:02+09:00",
     "freshness": "current",
-    "status_note": "No competitor changes cleared the current threshold in the latest monitor run; this currently reads as a stable watch period.",
-    "sparse_explanation": "This view is quiet because nothing crossed the important or watch threshold. The recent signal history below still shows lower-signal movement while the current posture cards preserve baseline context.",
+    "status_note": "Meaningful competitor movement is present in the latest monitor run.",
+    "sparse_explanation": "",
     "usage_note": "Use this page for direct-competitor monitoring across Project44, FourKites, Shippeo, Transporeon, Wakeo, and GoComet.",
     "team_notes": [
-      "No peer moved far enough to change the current competitive picture this run.",
-      "Across peers, AI, automation, and data quality / connectivity remain the dominant narrative cluster.",
-      "Latest lower-signal item came from Project44: Project44 status page shows active incident activity: Rating Services Timeout Errors (minor)."
+      "Newest meaningful competitor move: Project44 Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable.",
+      "Across peers, AI, automation, and data quality / connectivity remain the dominant narrative cluster."
     ],
-    "change_label": "Baseline unchanged",
-    "change_detail": "No peer crossed the watch threshold this run; the last logged signal was 4 days ago.",
+    "change_label": "Important change detected",
+    "change_detail": "Project44 is driving the newest meaningful change in the peer set.",
     "targets_fetched": 28,
     "target_count": 28,
-    "important_count": 0,
+    "important_count": 1,
     "watch_count": 0,
-    "last_signal_label": "4 days ago",
+    "last_signal_label": "Today",
     "company_summaries": [
       {
         "company": "Project44",
-        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement."
+        "summary": "Current narrative leans toward AI and automation, data quality / connectivity, and optimization / procurement. Status page: Service Under Maintenance."
       },
       {
         "company": "FourKites",
@@ -328,9 +329,31 @@
         "count": "3"
       }
     ],
-    "important_changes": [],
+    "important_changes": [
+      {
+        "company": "Project44",
+        "importance": "important",
+        "summary": "Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable.",
+        "signal_type": "status_change",
+        "page_slug": "status",
+        "source_title": "Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable.",
+        "source_url": "https://status.project44.com/api/v2/summary.json",
+        "evidence": [
+          "Service Under Maintenance",
+          "SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable"
+        ]
+      }
+    ],
     "watch_items": [],
     "recent_signal_history": [
+      {
+        "detected_date": "2026-12-27",
+        "company": "Project44",
+        "importance": "important",
+        "signal_type": "status change",
+        "summary": "Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable.",
+        "source_url": "https://status.project44.com/api/v2/summary.json"
+      },
       {
         "detected_date": "2026-12-22",
         "company": "Project44",
@@ -370,49 +393,42 @@
         "signal_type": "status change",
         "summary": "Project44 status page returned to all systems operational.",
         "source_url": "https://status.project44.com/api/v2/summary.json"
-      },
-      {
-        "detected_date": "2026-12-14",
-        "company": "Project44",
-        "importance": "important",
-        "signal_type": "status change",
-        "summary": "Project44 status page shows active incident activity: Degraded Performance in Ocean Tracking (Global) (major).",
-        "source_url": "https://status.project44.com/api/v2/summary.json"
       }
     ],
     "source_artifacts": [
-      "competitor_monitor/output/runs/competitor-monitor-20261226T044607+0900.json",
-      "competitor_monitor/output/reports/competitor-monitor-2026-12-26.md"
+      "competitor_monitor/output/runs/competitor-monitor-20261227T044602+0900.json",
+      "competitor_monitor/output/reports/competitor-monitor-2026-12-27.md"
     ],
     "warnings": []
   },
   "strategic_brief": {
     "week_label": "2026-W52",
-    "week_end_date": "2026-12-26",
+    "week_end_date": "2026-12-27",
     "freshness": "current",
-    "status_note": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
+    "status_note": "Project44 is signaling AI positioning around procurement and tendering.",
     "sparse_explanation": "",
     "usage_note": "Use this page for the weekly strategic read across competitors, adjacent platforms, analyst reports, and macro or regulatory signals.",
     "team_notes": [
-      "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
-      "Continue accumulating weekly history so the system can separate stable market posture from real directional change."
+      "Project44 is signaling AI positioning around procurement and tendering.",
+      "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
-    "change_label": "Low-change week",
-    "change_detail": "The strategic layer is current, but nothing crossed the important threshold in this weekly run.",
+    "change_label": "Signal set changed",
+    "change_detail": "The underlying strategic signal set differs from the prior weekly run.",
     "executive_takeaways": [
-      "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn."
+      "Project44 is signaling AI positioning around procurement and tendering."
     ],
     "strategic_movements": [
-      "No competitor, adjacent-platform, analyst, or macro signal crossed the current importance threshold this week."
+      "Project44 (direct competitor) is pushing AI positioning around procurement and tendering."
     ],
     "team_implications": [
-      "Continue accumulating weekly history so the system can separate stable market posture from real directional change."
+      "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story."
     ],
     "open_questions": [
-      "Keep the source registry tight and review whether any external source deserves a higher or lower priority after the next 2-3 weekly runs."
+      "Does our AI and decision-support story read as specific, credible, and tied to real operator workflows rather than generic automation language?",
+      "Review the thesis register and confirm whether any newly active thesis should change current positioning, roadmap framing, or founder messaging."
     ],
     "coverage_confidence": "Observed 6/17 watch sources this week. Reference coverage is 0/2. Confidence is reduced by coverage gaps: Watch coverage gap for Freightos freightos_baltic_index: no seeded offline snapshot yet Watch coverage gap for New York Fed gscpi: no seeded offline snapshot yet",
-    "coverage_summary": "Observed 6/17 watch sources this week. 11 live watch gaps remain. Nothing meaningful crossed the current strategic threshold.",
+    "coverage_summary": "Observed 6/17 watch sources this week. 11 live watch gaps remain.",
     "watch_gap_notes": [
       "Freightos baltic index is not seeded yet, so live watch coverage is incomplete this week.",
       "New York Fed gscpi is not seeded yet, so live watch coverage is incomplete this week.",
@@ -432,17 +448,32 @@
     "watch_source_total": 17,
     "reference_source_observed": 0,
     "reference_source_total": 2,
-    "important_signal_count": 0,
+    "important_signal_count": 1,
     "active_theses": [],
-    "top_signals": [],
+    "top_signals": [
+      {
+        "entity_name": "Project44",
+        "source_title": "Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable.",
+        "source_layer": "direct competitor",
+        "strategic_move": "AI positioning",
+        "workflow_scope": "procurement and tendering",
+        "claimed_outcome": "unknown",
+        "importance_tier": "important",
+        "confidence": "high",
+        "evidence_excerpt": "Project44 status page shows active incident activity: SAIA (SAIA Freight) – Carrier System Maintenance, LTL Rating Unavailable. Service Under Maintenance",
+        "team_implication": "AI claims are becoming table stakes; this raises the bar for specificity, credibility, and evidence in our decision-support story.",
+        "emerging_motif": "unknown",
+        "source_url": "https://status.project44.com/api/v2/summary.json"
+      }
+    ],
     "recent_history": [
       {
         "week_label": "2026-W52",
-        "week_end_date": "2026-12-26",
-        "takeaway": "No meaningful strategic movement stood out this week; this currently looks more like a stable or low-change week than a new category turn.",
-        "signal_count": "0",
+        "week_end_date": "2026-12-27",
+        "takeaway": "Project44 is signaling AI positioning around procurement and tendering.",
+        "signal_count": "1",
         "active_thesis_count": "0",
-        "signal_signature": "",
+        "signal_signature": "Project44|direct_competitor|ai_positioning|45e916bc9dbba1e6feaca5cdfb16c5220a71f3f1",
         "observed_source_count": "6",
         "total_source_count": "17"
       },
